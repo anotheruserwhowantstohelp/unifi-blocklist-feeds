@@ -1,0 +1,118 @@
+"""Prepare HaGeZi lists for size-limited importers. GPL-3.0."""
+import hashlib
+import ipaddress
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+SHA = sys.argv[1]
+if not re.fullmatch("[0-9a-f]{40}", SHA):
+    raise ValueError("Expected a full upstream revision")
+BASE = f"https://raw.githubusercontent.com/hagezi/dns-blocklists/{SHA}/"
+LICENSE = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+NATIVE = "amazon apple huawei winoffice samsung tiktok tiktok.extended lgwebos roku vivo oppo-realme xiaomi"
+KEYS = ["pro.mini", "tif.mini", "hoster", "dyndns", "ipv4"] + ["native." + x for x in NATIVE.split()]
+LABEL = r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?"
+DOMAIN = re.compile(rf"(?:{LABEL}\.)+{LABEL}")
+OUT = Path("feeds")
+INDEX = OUT / "manifest.json"
+previous = json.loads(INDEX.read_bytes()) if INDEX.exists() else {}
+files = {}
+records = {}
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def fetch(path):
+    if len(sys.argv) == 3:
+        return (Path(sys.argv[2]) / path).read_bytes()
+    url = BASE + path
+    with urlopen(Request(url, headers={"User-Agent": "blocklist-feed-builder/1"}), timeout=40) as response:
+        if response.status != 200 or response.geturl() != url:
+            raise ValueError("Unexpected upstream response")
+        data = response.read(16_000_001)
+    if not 0 < len(data) <= 16_000_000:
+        raise ValueError("Invalid download size")
+    return data
+
+
+def require(test, reason):
+    if not test:
+        raise ValueError(reason)
+
+
+def prepare(key):
+    ip = key == "ipv4"
+    split = key.endswith(".mini")
+    path = "ips/tif.txt" if ip else f"wildcard/{key}-onlydomains.txt"
+    raw = fetch(path)
+    lines = raw.decode("utf-8").splitlines()
+    comments = [x for x in lines if x.startswith("#")]
+    data = [x for x in lines if x and not x.startswith("#")]
+    count = len(data)
+    require(0 < count == len(set(data)), key + " missing or duplicate entries")
+    if ip:
+        require(count > 10000 and not comments and all(str(ipaddress.IPv4Address(x)) == x for x in data), key)
+    else:
+        header = dict(x[2:].split(": ", 1) for x in comments if ": " in x)
+        require(int(header["Number of entries"]) == count and "HaGeZi" in header["Title"], key)
+        require(all(len(x) <= 253 and DOMAIN.fullmatch(x) and not x.split(".")[-1].isdigit() for x in data), key)
+    if split:
+        require(count > 80000, key + " unexpected source size")
+    old = previous.get("sources", {}).get(key, {})
+    require(count >= 0.8 * old.get("count", 0), key + " shrank by over 20%")
+    info = {"source": path, "count": count, "sha256": digest(raw)}
+    if not ip:
+        info["version"] = header["Version"]
+        require(re.fullmatch(r"\d+(?:\.\d+)+", info["version"]), key)
+        if "version" in old:
+            require(list(map(int, info["version"].split("."))) >= list(map(int, old["version"].split("."))), key)
+    records[key] = info
+    parts = [[], []] if split else [[]]
+    for item in data:
+        group = hashlib.sha256(item.encode()).digest()[0] >> 7 if split else 0
+        parts[group].append(item)
+    require(sorted(sum(parts, [])) == sorted(data), key + " split mismatch")
+    for i, part in enumerate(parts, 1):
+        require(0 < len(part) <= 100000, key + " exceeds list capacity")
+        name = "tif-ipv4" if ip else key.replace(".", "-")
+        payload = raw
+        if split:
+            name += f"-{i}"
+            notice = [x for x in comments if not x.startswith("# Number of entries:")]
+            notice += [f"# Partition {i}/2 by SHA-256, sorted. HaGeZi source dated {header['Last modified']}.",
+                       "# First partitioned 2026-12-14. GPL-3.0. See LICENSE. No warranty.",
+                       f"# Number of entries: {len(part)}"]
+            payload = ("\n".join(notice + sorted(part)) + "\n").encode()
+        files[name + ".txt"] = payload
+        print(name, len(part))
+
+
+def intact():
+    hashes = previous.get("outputs", {})
+    return (previous.get("revision") == SHA and len(hashes) == 19
+            and previous.get("builder") == digest(Path(__file__).read_bytes())
+            and Path("LICENSE").is_file() and digest(Path("LICENSE").read_bytes()) == LICENSE
+            and all((OUT / k).is_file() and digest((OUT / k).read_bytes()) == v for k, v in hashes.items()))
+
+
+if intact():
+    print("Upstream revision and 19 verified files unchanged")
+    sys.exit(0)
+license_data = fetch("LICENSE")
+require(digest(license_data) == LICENSE, "Review upstream license change")
+for key in KEYS:
+    prepare(key)
+require(len(files) == 19, "Unexpected output count")
+manifest = {"revision": SHA, "builder": digest(Path(__file__).read_bytes()), "sources": records,
+            "outputs": {k: digest(v) for k, v in files.items()}}
+OUT.mkdir(exist_ok=True)
+Path("LICENSE").write_bytes(license_data)
+for name, data in files.items():
+    (OUT / name).write_bytes(data)
+INDEX.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+require(all(digest((OUT / k).read_bytes()) == v for k, v in manifest["outputs"].items()), "Write error")
