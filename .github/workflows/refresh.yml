@@ -1,0 +1,39 @@
+name: Refresh HaGeZi feeds
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.event.repository.fork == false && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check upstream and validate feeds at one revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          revision=$(gh api repos/hagezi/dns-blocklists/commits/main -H 'Accept: application/vnd.github.sha')
+          python3 build.py "$revision"
+      - name: Commit the verified snapshot if changed
+        run: |
+          set -eu
+          git add -- LICENSE feeds/manifest.json feeds/*.txt
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update verified HaGeZi feeds and checksums"
+          git push origin HEAD:"$GITHUB_REF"
