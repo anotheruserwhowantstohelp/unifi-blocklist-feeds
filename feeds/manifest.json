@@ -14,14 +14,14 @@
     "native-tiktok.txt": "1bb705b46f1db067e930a254ffd8ab5bff19468a4a736cd252f3524484523779",
     "native-vivo.txt": "893fe760641bd3569d92f7f59524c02a860b4ad3f3e1806fd75148bfed6c9b58",
     "native-winoffice.txt": "efb9f0a07ab824f65b59afc6bba016d8332282fc9da6638d69036c99f497684a",
-    "native-xiaomi.txt": "f6969caa18798ba2781073939f7477e6f90c0d9cfc4c1ba5ffe70d5ad739eb83",
-    "pro-mini-1.txt": "b0ec32880fe2927ac65c7b2513772e473746b1e95267cfc78a2690907dd7adc2",
-    "pro-mini-2.txt": "3c4805ab5182eed1884450745a10b738b0eb3bd3f29a987e03bc2da6041eee6d",
+    "native-xiaomi.txt": "f666b4fb88789aa3900fc46074ab1125ba4c8f174ebd44cc884bc07394acf902",
+    "pro-mini-1.txt": "1541f3b3bed9ba5fdf1177c81eea9dbb252c1e795a8ca03159d77559433cefab",
+    "pro-mini-2.txt": "7a97e380f81fa15575355e6c6979f4ae975cfff02f162af2b428618ac9101a5d",
     "tif-ipv4.txt": "6ce3d5e9403cb892a92b32d6ae868fcc5476785c6c5f59c541d5a6f3d640c445",
-    "tif-mini-1.txt": "79815c12fdafb16c9d230bd34e94209ed2966f9ee4821e832d91ede0946e892a",
-    "tif-mini-2.txt": "2afef3ac5c584904b69a23c26d08471071367a47b55fff7ce5af57ba49ea550b"
+    "tif-mini-1.txt": "e182ce8e4d2e035828f9232da6b36f4e9342282f4f6402d8f85ed4cdfdae2c70",
+    "tif-mini-2.txt": "37cb4e9fc541b81927a90dcb257c599428f5254f2b15e19432840970c7c38ae2"
   },
-  "revision": "3baaae1956b5d7520ce922def6c3485a6a3d9c13",
+  "revision": "9cad8312374959ef8bbf618e58443fa4a41692c1",
   "sources": {
     "dyndns": {
       "count": 1887,
@@ -107,22 +107,22 @@
       "version": "2026.1218.2217.38"
     },
     "native.xiaomi": {
-      "count": 364,
-      "sha256": "f6969caa18798ba2781073939f7477e6f90c0d9cfc4c1ba5ffe70d5ad739eb83",
+      "count": 365,
+      "sha256": "f666b4fb88789aa3900fc46074ab1125ba4c8f174ebd44cc884bc07394acf902",
       "source": "wildcard/native.xiaomi-onlydomains.txt",
-      "version": "2026.1211.2219.00"
+      "version": "2026.1219.1758.58"
     },
     "pro.mini": {
-      "count": 123716,
-      "sha256": "e148c9f776a2d5367df00e63230594f6041ed647f8be9d6e045fe45b3473240a",
+      "count": 124141,
+      "sha256": "14982cd55d988a732bb40525f5032c9b04a395244132bd1915b71d3e0849e874",
       "source": "wildcard/pro.mini-onlydomains.txt",
-      "version": "2026.1219.1506.12"
+      "version": "2026.1219.2306.17"
     },
     "tif.mini": {
-      "count": 125820,
-      "sha256": "71a663e438de7bfd6e3bb87e3dabaf12d298ce6a1eeed79a1e428a473d7110e0",
+      "count": 125670,
+      "sha256": "add15e66f063c3ee7d2486a55baf4c122d5bd4a59a272741a97e81fa03fd7620",
       "source": "wildcard/tif.mini-onlydomains.txt",
-      "version": "2026.1219.1456.43"
+      "version": "2026.1219.2256.26"
     }
   }
 }
