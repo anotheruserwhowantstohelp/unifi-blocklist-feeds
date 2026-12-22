@@ -6,13 +6,13 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 22 Dec 2026 07:49 UTC
-# Version: 2026.1222.0749.54
+# Last modified: 22 Dec 2026 15:07 UTC
+# Version: 2026.1222.1507.25
 # Syntax: Domains (without subdomains)
 #
-# Partition 1/2 by SHA-256, sorted. HaGeZi source dated 22 Dec 2026 07:49 UTC.
+# Partition 1/2 by SHA-256, sorted. HaGeZi source dated 22 Dec 2026 15:07 UTC.
 # First partitioned 2026-12-14. GPL-3.0. See LICENSE. No warranty.
-# Number of entries: 61784
+# Number of entries: 61750
 0--d.com
 0-0.fr
 0-btc.com
@@ -2160,7 +2160,6 @@ a.aberatii.com
 a.ac.qq.com
 a.apkpures.xyz
 a.auk.com
-a.aylix.xyz
 a.beautymomente.com
 a.brack.ch
 a.cdnpure.com
@@ -5678,7 +5677,6 @@ advertisercommunity.com
 advertisespace.com
 advertising-api-eu.amazon.com
 advertising-api.amazon.com
-advertising-cdn.com
 advertising-cdn.dpgmedia.cloud.edgekey.net
 advertising-cdn.immediate.co.uk
 advertising-module-nonprod.api.dpgmedia.cloud
@@ -6359,7 +6357,6 @@ ajcdubkqpymme.site
 ajddolrmsfsvg.space
 ajfhjjrjssdwr.site
 ajfnee.com
-ajgmkcjhdnbld.space
 ajgqizdtuox.in
 ajillionmax.com
 ajirockcreditunion.com
@@ -10079,7 +10076,6 @@ anjopiezgjsfc.site
 anjoubyliner.rest
 anker-analytics-apisix-eu-prod-1741495283.eu-central-1.elb.amazonaws.com
 anker-france.fr
-anker-ruilerij.cloud
 ankolisiloam.com
 ankushaedna.com
 ankwgvrgrjqdr.site
@@ -10757,7 +10753,6 @@ aqatudxyzqtij.site
 aqbpdanzokwmt.space
 aqcgskboy0.com
 aqle3.com
-aqnhivja.in
 aqqxtdtrhzmiq.site
 aquafusion.com.co
 aquakebesognetrips.cyou
@@ -12187,6 +12182,7 @@ basilic-immo.fr
 basilic.io
 basionsassay.com
 basketballshameless.com
+basketinion-invst.club
 basketinion.pro
 basrabrothers.com
 bass2poll.com
@@ -12482,7 +12478,6 @@ beautywithanedge.org
 beaversculicid.cyou
 beblesscattier.cfd
 bebmkppcgcnql.website
-beckerseguros.com.br
 beckmancoulter.com.102.122.2o7.net
 beckoning-whitecat.com
 beclosepatonce.com
@@ -13024,6 +13019,7 @@ bicp-analytics.postscript.io
 bicp-analytics.postscript.io.cdn.cloudflare.net
 biczjgwylcbdn.online
 bid-adnoc.com
+bid-openpath.ttdcdn.org
 bid.adswag.ai
 bid.buluken.com
 bid.glass
@@ -13623,7 +13619,6 @@ bnqt.com
 bnqt.com.ssl.sc.omtrdc.net
 bnrsis.com
 bnsthnozabfpi.online
-bnsuqmgwak.com
 bntech.io
 bntrace.com
 bnudvbnkebtzp.online
@@ -13763,6 +13758,7 @@ bony-teaching.com
 bonzai.co
 bonzi.com
 bonzuna.com
+boobausauhipsa.net
 booble.com
 boobsdate.com
 boobzi.com
@@ -13815,7 +13811,6 @@ bootingunpickedusable.com
 bootyregisteredcleared.com
 boowellness.screenconnect.com
 boozallen.com.sc.omtrdc.net
-bopwraegbxkbo.website
 bopyq.myhillcountrygrass.com
 boq.com.au.data.adobedc.net
 boquan.net
@@ -15724,6 +15719,7 @@ cdn45602216.ahacdn.me
 cdn45892007.ahacdn.me
 cdn4image.com
 cdn5.userzoom.com
+cdn62542989.ahacdn.me
 cdn65.com
 cdn65182383.ahacdn.me
 cdn7.rocks
@@ -17640,7 +17636,6 @@ collegedumontois.fr
 collegelesmaillettes.fr
 collegesportslive.com.ssl.sc.omtrdc.net
 collegiogeometri.it
-collinebondoux.cloud
 colloqcatapan.cyou
 collserve.com
 colmar-soldes.fr
@@ -18424,6 +18419,7 @@ courageferia.rest
 courier-journal.com.ssl.d1.sc.omtrdc.net
 couriermail.com.au.ssl.sc.omtrdc.net
 courrierfrance24.fr
+courtegure-be.net
 courthousebaloney.com
 courthousezoological.com
 cousinyschistolive.cyou
@@ -21310,7 +21306,6 @@ discord-analytic.mintlify.site
 discord-analytics.mintlify.site
 discord.kim
 discordlogin.com
-discords.co.uk
 discorg.gg
 discotel.de.ssl.sc.omtrdc.net
 discount-audio-equipment.com
@@ -21622,7 +21617,6 @@ dnet.mb.qq.com
 dnhfi5nn2dt67.cloudfront.net
 dnhgz729v27ca.cloudfront.net
 dnj.com.sc.omtrdc.net
-dnjdkumlkguwr.online
 dnjjsaftgijjc.space
 dnkeeper-drru.platform.dbankcloud.ru
 dnkeeper.dbankcloud.com
@@ -21961,7 +21955,6 @@ dpurwchphqgqv.website
 dpuz3hexyabm1.cloudfront.net
 dpylesvzwtxpl.site
 dq06u9lt5akr2.cloudfront.net
-dqcikjhmmppxj.website
 dqciuftqqizon.website
 dqcnhcmiaosjv.online
 dqd5t8xfxmhi7.cloudfront.net
@@ -23117,7 +23110,6 @@ elonte.xyz
 eloqua-trackings.unity.com
 eloqua-trackings.unity3d.com
 eloquatrack.kistler.com
-eloquentgossipold.com
 elpais.com.sc.omtrdc.net
 elpasotimes.com.ssl.sc.omtrdc.net
 elpushnot.ru
@@ -23187,7 +23179,6 @@ embedslubbers.cyou
 ember-static.xyz
 emberbet-casino.fr
 embetox.com
-embitterlorrycar.com
 emblemsdumper.qpon
 embrace.io
 embraidcolloprhoda.cyou
@@ -23277,7 +23268,6 @@ encadix.com.102.122.2o7.net
 encasehighlight.com
 enchantmentwhichever.com
 encodelp.com
-encodewallacecockroach.com
 encolorketen.cyou
 encouragingjawsordinarily.com
 encrasp.qpon
@@ -23637,7 +23627,6 @@ erstegroupitinternat.tt.omtrdc.net
 erstzwd.bond
 ert3my6gucx3obctb34fui2hf.cfd
 ertya.com
-eruvjoqnyackpp.com
 ervnwfs.bond
 erysilenitmanb.com
 erzrdrobhzdui.website
@@ -25234,7 +25223,6 @@ fj0fafgpca.data.adobedc.net
 fj5cicyidq.data.adobedc.net
 fjbzxiwik4.data.adobedc.net
 fjdlzdovopezp.site
-fjmnpvnmxugih.space
 fjordsand.com
 fjpqyccvpqxja.site
 fjsgshqhngqkp.site
@@ -26316,7 +26304,6 @@ fussyhiccup.qpon
 fustyjako.com
 fusuvwypvpnka.online
 futado.pl
-futbollibrestvhd.org
 futbollibretvhd.net
 futcamisas.com.br
 futseerdoa.com
@@ -26514,7 +26501,6 @@ gabe.hit.gemius.pl
 gabinet-harmonia.pl
 gabionsquaverswhimper.cfd
 gablingcaph.qpon
-gabokvfuxpux.in
 gaby.hit.gemius.pl
 gac.mn
 gacor.zone
@@ -27875,7 +27861,6 @@ gpb-bank.pl
 gpcasla.org
 gpfihqkvbcifz.space
 gpggrcdum.web.app
-gphbgsxsflkmx.website
 gpheudqgrcnkt.site
 gpl.adocean.pl
 gpladpl.hit.gemius.pl
@@ -28513,7 +28498,6 @@ gyakusimei.com
 gyallhj.top
 gyassacrunk.cyou
 gydra2web.co
-gydwdxgyhthvt.website
 gygdmy.com
 gygestopics.cyou
 gyh1lh20owj.ru
@@ -28653,7 +28637,6 @@ hajjisblur.cyou
 hajper.com
 hakluqornnp.in
 hal-courrierinternational-com-cddc.at-o.net
-halamob.com
 halduoculus.cfd
 halesrevenge.rest
 halffullglassnews.com
@@ -28724,7 +28707,6 @@ haploneuro.casa
 happenedquantity.com
 happierleads.com
 happy-hugo-casino.fr
-happycleanplus.com
 happyfamilyrecipes.com
 happyfresh.fr
 happygolucky-officer.com
@@ -30015,6 +29997,7 @@ hydra2020.top
 hydra2020zerkalo.com
 hydra20original.com
 hydra2wep.co
+hydranten.net
 hydraulicpowerpack.com
 hydridspassage.qpon
 hydro-metrics.co.nz
@@ -30937,7 +30920,6 @@ industrymatter.com.102.122.2o7.net
 indylhoppers.cfd
 ineed2s.ro
 ineedhits.com
-inenau.com
 inetrbankempresa.info
 inetrek.com
 inexeyxzouqzh.space
@@ -31024,6 +31006,7 @@ infosisconsultancy.com
 infostation.digital
 infotechsquare.com
 infox.sg
+infoxnet.org
 infra.by
 infracon.com.eg
 infractions-reglement.fr
@@ -32345,7 +32328,6 @@ jollypine.biz
 jonahsanyasi.com
 jonasfrozepyjamas.com
 jonath.co.uk
-jonathanbartz.com
 jonathanelsteinlaw.com
 jonquewugg.qpon
 jonrmgxcshyqx.space
@@ -32764,7 +32746,6 @@ k8s-sentry-sentryus-ca23f0e281-837490149.us-east-1.elb.amazonaws.com
 k8x3xjunl4ku9jh78z7tb6.cfd
 k953.mattijaliisa.fi
 k9dmcndbni.data.adobedc.net
-k9instructor.com
 k9l.7b1d8e4c9a.com
 k9x1d1uuj0.com
 ka1bsc6mm0.com
@@ -34313,7 +34294,6 @@ legianocasinos-fra.fr
 legianofrance-fr.fr
 legianos.fr
 legiferhawking.cyou
-legime.com
 legionbet-casino.fr
 legma.net
 lego.com.ssl.d1.sc.omtrdc.net
@@ -34371,7 +34351,6 @@ leoncasino-officiel.fr
 leoncasino-online.fr
 leonmedicalcenters-coronavirus.com
 leonoticias.com.ssl.sc.omtrdc.net
-leopardstone.com
 leoswc.com
 leotardbossage.com
 leoyard.com
@@ -34925,7 +34904,6 @@ ln.ac.th
 ln3v4pjf1h.com
 lnbjvhefrwuxh.website
 lndhikrs.cfd
-lndkfpknvusoh.website
 lnfqqqnevxuvl.website
 lngtd.com
 lnk0.com
@@ -35543,7 +35521,6 @@ lomtaretrace.com
 londonbridge.ai
 londonintegratedsystems.co.uk
 londreschetahs.cyou
-lonemask.com
 longabeach.com
 longchamppascher.fr
 longchampsac.fr
@@ -39982,7 +39959,6 @@ mpixel.zimad.com
 mpixtvmmydzbs.space
 mplcaowqtuisj.site
 mpmbooks.com
-mpnvbjylbefgf.space
 mpnvgnf.top
 mps.nab.com.au.greylabeldelivery.com
 mps.nbcuni.com
@@ -40404,6 +40380,7 @@ myprofessionaljourney.com
 myr8h1k1.xyz
 myredvest-analytics-lowesportal.axisapps.io
 myreferer.com
+myroledance.com
 mysamba.tv
 myscreen.com
 mysecondarydns.com
@@ -40539,7 +40516,6 @@ nannieismdom.click
 nanroom.net
 nantecranes.com
 nanteparge.cloud
-nanteparge.win
 naobet-casino.fr
 naotokendos.com
 nap5k.com
@@ -40946,7 +40922,6 @@ newvaluetool.de
 newwaterfordcreditunion.com.ssl.sc.omtrdc.net
 newwave.orge.pl
 newwestenergy.com.data.adobedc.net
-newworldhacks.com
 newworldsreading.com.data.adobedc.net
 newyorker.com.sc.omtrdc.net
 newyorker.com.ssl.sc.omtrdc.net
@@ -42558,7 +42533,6 @@ oupar5ykmi.data.adobedc.net
 oupskkyjgryib.site
 ouraltis.de
 ourc62.com
-ourdream.ai
 ourdreamersai1.com
 ourhobby.com
 ournet-analytics.com
@@ -43474,7 +43448,6 @@ ph.vapi.ai
 phakvnfmsh.data.adobedc.net
 phandorra.com
 phanquang.vn
-phantom-websapp.com
 pharerendoline.net
 pharm-store.com
 pharmacie-centrale-annecy.fr
@@ -43649,7 +43622,6 @@ ping.pinyin.sogou.com
 ping.ublock.org
 pingiris.com
 pingmeter.com
-pingomatic.com
 pinklion.io
 pinklycasinet.cyou
 pinkribbonbottle.com.sc.omtrdc.net
@@ -44151,6 +44123,7 @@ pla.fwdcdn.com
 pla.uqload.vc
 placageceloms.cfd
 placateinodes.cfd
+place-za-towar.world
 placebubble.gimbal.com
 placeholder.treeum.net
 placeiq.com
@@ -45269,6 +45242,7 @@ protrafficinspector.com
 protys-protys-fr-cddc.at-o.net
 proudmango.com
 proudspoon.com
+prouewalorion.shop
 provesrc.com
 providentpersonalcredit.com.ssl.d2.sc.omtrdc.net
 providepinprickkidnapping.com
@@ -45819,7 +45793,6 @@ qfhbdinu.com
 qfjggtpggwnjh.site
 qfsehfsamzqxf.online
 qfukqynwbmatq.space
-qfvvqvxfwkfjr.website
 qfzekovbv6.data.adobedc.net
 qgafxqrbwmmlz.site
 qgauajujymtaw.site
@@ -45830,7 +45803,6 @@ qh88.pro
 qhigh.com
 qhm2.cnzz.com
 qhrwivomdcstb.online
-qhuxuhlas.in
 qi39r2ty33pv51462.cfd
 qibkkioqqw.com
 qibvmomiz.in
@@ -45884,7 +45856,6 @@ qmpvxj5cbu.data.adobedc.net
 qmywsmlwutwcx.online
 qn-fileserverpcdn.cdn.huya.com
 qnbmsguogplqg.online
-qncyhluuaoorh.website
 qngi4le5l43ro7j.cfd
 qnjpcchsedxxb.site
 qnmdejhbr.com
@@ -46073,6 +46044,7 @@ qvjoiscfak.data.adobedc.net
 qvrwjxanhbqwd.site
 qvscbfsycupgc.website
 qvsvnckpsmbdu.online
+qvzxen.com
 qwadro.com
 qwbeznyeyonyr.space
 qwerty24.net
@@ -47001,6 +46973,7 @@ rierra-ads.com
 riesbromid.qpon
 riffedsubpart.com
 riffianastelygorlin.cyou
+rifflingo.com
 rifiariass.casa
 riftgrumbly.cfd
 rightdecision.us
@@ -53643,7 +53616,6 @@ sturdyreckontance.com
 sturdysnail.com
 sturkbcd.cfd
 stussydeutschland.de
-stxcapital.online
 styanduppa.cyou
 stylebox.co.il
 stylefind.com.102.122.2o7.net
@@ -57020,7 +56992,6 @@ ttdl-ads.b-cdn.net
 ttdrwznrvngka.site
 ttiinc.com.sc.omtrdc.net
 ttiinc.com.ssl.sc.omtrdc.net
-ttiowvvtecr.in
 ttjalmpyrnpvn.online
 ttkxny.com
 ttlowe.com
@@ -57135,7 +57106,6 @@ turtleaspen.com
 turukusa.com
 tusanuncios.com.ssl.sc.omtrdc.net
 tusehzdefdblz.space
-tusmkqmx.com
 tutechopr.com
 tutelasunroom.cyou
 tutorermulvelbekiss.cyou
@@ -58391,7 +58361,6 @@ uyhgctjukmwpf.site
 uyjcg5c6pu.data.adobedc.net
 uyjenxxkkn.data.adobedc.net
 uyjhzkltcwfnv.website
-uyjnwzflrktiy.website
 uyndrsehspfpv.site
 uynxuywkazsnz.website
 uytlelkndbwmy.site
@@ -58520,7 +58489,6 @@ valitancia.live
 valleydod.fun
 valmarfr.fr
 valo.ai
-valorialys.click
 valoroden.click
 valorwellnessfdnp.com
 valrastina.store
@@ -58679,6 +58647,7 @@ velobet-fr.fr
 velobetcasino.fr
 velocitycu.com.data.adobedc.net
 velogonshik.org
+velorandixo.net
 velorin.de
 velou.com
 veltarivesso.shop
@@ -58795,7 +58764,6 @@ vfw.amazon-adsystem.com
 vfwm-us.amazon-adsystem.com
 vfws.amazon-adsystem.com
 vfza-analytics.digital.medallia.eu
-vg7progress.it
 vgas.co.in
 vgaxvbcqd8.data.adobedc.net
 vgdselywhurms.site
@@ -59715,7 +59683,6 @@ wdciliercqndn.site
 wdeportes.com.data.adobedc.net
 wdfl.co
 wdiylvapyzygy.website
-wdkbxmkwnakiv.site
 wdomu24.pl
 wdorp22.lat
 wdp.brave.com
@@ -60232,6 +60199,7 @@ williamoneil.com.ssl.sc.omtrdc.net
 williams-sonoma.com.d1.sc.omtrdc.net
 williams-sonoma.com.ssl.d1.sc.omtrdc.net
 willingcease.com
+willow-delta-cdn-10.workers.dev
 willowplain.me
 wilsonniblett.com.data.adobedc.net
 win-baycasino.fr
@@ -60510,7 +60478,6 @@ wp3.xyz
 wp3qhtu5.pro
 wpcu.ca.ssl.sc.omtrdc.net
 wpkkdkgeplodnrfi.com
-wplata.lat
 wpncdn.com
 wpnetwork.eu
 wpnjs.com
@@ -60670,7 +60637,6 @@ www-analytics.ripe.net
 www-aviamasters.fr
 www-banner.chat.ru
 www-google-analytics-com.www.bibproxy.du.se
-www-gov-informator.com
 www-gov-wiadomosci.com
 www-searching.com
 www-servicesze-go-ve.com
@@ -61385,6 +61351,7 @@ yuckeltonguer.com
 yuexqbnmooqne.site
 yueyuego.com
 yuhuan.cc
+yuikasdojhf.com
 yukishigure.com
 yuktamedia.com
 yule.sohu.com
@@ -61728,7 +61695,6 @@ zpu.samsungelectronics.com
 zpvkqvxojf.data.adobedc.net
 zqtk.net
 zreality-matomo-alb-613001580.eu-central-1.elb.amazonaws.com
-zrela-prihodarna.cloud
 zrgopqiybkbrk.site
 zripuzonhtuh.de
 zrlssa.biz
