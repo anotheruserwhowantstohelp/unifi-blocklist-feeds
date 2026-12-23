@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 20 Dec 2026 23:16 UTC
-# Version: 2026.1220.2316.34
+# Last modified: 23 Dec 2026 15:16 UTC
+# Version: 2026.1223.1516.38
 # Syntax: Domains (without subdomains)
-# Number of entries: 1892
+# Number of entries: 1891
 #
 dyn.addr.tools
 changeip.co.uk
@@ -931,6 +931,7 @@ inflict.us
 info.tm
 inkcat.net
 innograph.com
+insidedns.com
 instanthq.com
 invitee.net
 iok.la
@@ -1349,7 +1350,6 @@ now-dns.com
 now-dns.net
 now-dns.org
 nowddns.com
-ns01.biz
 ns01.info
 ns01.us
 ns02.biz
@@ -1883,7 +1883,6 @@ yourspecialtee.com
 yoursupport.biz
 yourtrap.com
 z0d.eu
-z86.ru
 zaibar.ro
 zanity.net
 zapto.live
