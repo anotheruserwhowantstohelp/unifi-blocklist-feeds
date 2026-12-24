@@ -15,13 +15,13 @@
     "native-vivo.txt": "893fe760641bd3569d92f7f59524c02a860b4ad3f3e1806fd75148bfed6c9b58",
     "native-winoffice.txt": "efb9f0a07ab824f65b59afc6bba016d8332282fc9da6638d69036c99f497684a",
     "native-xiaomi.txt": "f666b4fb88789aa3900fc46074ab1125ba4c8f174ebd44cc884bc07394acf902",
-    "pro-mini-1.txt": "17e637147ef68c5c45e0ee729ca08f83f1f86bfab155bab1759da6f433acb91c",
-    "pro-mini-2.txt": "1cc2a34fb940ed3cc5b6c06710d985d5b810e184262a4385a932a2ee3569a1f7",
+    "pro-mini-1.txt": "ecb57eee281e0d950e8eab8da4ff535a57021f79d76b84fb7628730a58f38a5b",
+    "pro-mini-2.txt": "eabeafd130c8d4284bc8e17f30124827ec318d41e999d8731a9355009eb572b2",
     "tif-ipv4.txt": "6e085321e9900a66365d851a8f055d54e0ea6ba18923984ac5c77227ee17c9e5",
-    "tif-mini-1.txt": "97021aeb95cfe9c27467670007b21f650bd4c463bb80b98f9861c24d64ae254a",
-    "tif-mini-2.txt": "eb2cdbea8a786a0d0b299df4cd530d67a10a3a24754738e4d7aaf8f1501063a3"
+    "tif-mini-1.txt": "ec4b387e99accb72e721bae87091e16e24067fd7a291ef5d13d1c554a64446a7",
+    "tif-mini-2.txt": "78bfee945dac9f05217faac6eb847e94adb5d635904db5f162d7f46651c8f763"
   },
-  "revision": "f34a073b5a8e1444ae745473de76e862e946f9ca",
+  "revision": "0e5f9920ce55bab1bd1d07941f19222dc43ceeae",
   "sources": {
     "dyndns": {
       "count": 1890,
@@ -113,16 +113,16 @@
       "version": "2026.1219.1758.58"
     },
     "pro.mini": {
-      "count": 124273,
-      "sha256": "459aacfcf8d508648f8b538ccd1a57e698ed78b59f457dd9fcea874c4f31ea3e",
+      "count": 124444,
+      "sha256": "f1916dd191b942947e0505d9c10e1686ea751a17dc6e4b21ce56bcac5672c8b4",
       "source": "wildcard/pro.mini-onlydomains.txt",
-      "version": "2026.1224.0752.08"
+      "version": "2026.1224.1107.45"
     },
     "tif.mini": {
-      "count": 125098,
-      "sha256": "bf29f732a114837e02e465a65aa80e1fe89d9cb58fb2d9780cba043ab604c545",
+      "count": 124959,
+      "sha256": "b5d8478ac8f10fd51e905933761a71e7090b520f76d2d5757c36537b3d3fdbf0",
       "source": "wildcard/tif.mini-onlydomains.txt",
-      "version": "2026.1224.0742.00"
+      "version": "2026.1224.1056.46"
     }
   }
 }
