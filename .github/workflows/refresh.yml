@@ -2,7 +2,7 @@ name: Refresh HaGeZi feeds
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '17 * * * *'
 
 permissions:
   contents: write
@@ -18,13 +18,63 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check recent refresh history
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from datetime import datetime, timezone
+          from http.client import HTTPException
+          from urllib.request import Request, urlopen
+
+          now = datetime.now(timezone.utc)
+          repo = os.environ["GITHUB_REPOSITORY"]
+          run_id = int(os.environ["GITHUB_RUN_ID"])
+          base = f"https://api.github.com/repos/{repo}/actions/workflows/refresh.yml/runs"
+          summary = ["## Refresh health", f"Checked at {now:%Y-%m-%d %H:%M UTC}"]
+
+
+          def age(label, timestamp, limit):
+              iso = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+              minutes = max(0, int((now - iso).total_seconds() / 60))
+              state = f"{label} was {minutes} minutes ago"
+              summary.append(f"- {state} ({iso:%Y-%m-%d %H:%M UTC})")
+              if minutes >= limit:
+                  print(f"::warning title=Refresh overdue::{state}. Threshold {limit} minutes.")
+
+
+          try:
+              req = Request(base + "?branch=main&per_page=100", headers={"Accept": "application/vnd.github+json"})
+              with urlopen(req, timeout=15) as response:
+                  runs = json.load(response)["workflow_runs"]
+              previous = [r for r in runs if r["id"] < run_id]
+              scheduled = [r for r in previous if r["event"] == "schedule"]
+              successful = [r for r in previous if r["conclusion"] == "success"]
+              for label, group, field, limit in (
+                  ("Previous scheduled run", scheduled, "created_at", 90),
+                  ("Previous successful scheduled check", [r for r in scheduled if r["conclusion"] == "success"], "updated_at", 120),
+                  ("Previous successful check of any kind", successful, "updated_at", 120),
+              ):
+                  if group:
+                      age(label, max(r[field] for r in group), limit)
+                  else:
+                      print(f"::warning title=Refresh history incomplete::{label} is unavailable.")
+                      summary.append(f"- {label} is unavailable")
+          except (OSError, ValueError, KeyError, TypeError, HTTPException) as error:
+              print(f"::warning title=Refresh history unavailable::{type(error).__name__}. Cadence is unknown.")
+              summary.append("- Run history unavailable. Cadence is unknown.")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
+              print("\n".join(summary), file=output)
+          PY
       - name: Check upstream and validate feeds at one revision
+        id: validate
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           revision=$(gh api repos/hagezi/dns-blocklists/commits/main -H 'Accept: application/vnd.github.sha')
           python3 build.py "$revision"
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
       - name: Commit the verified snapshot if changed
         run: |
           set -eu
@@ -37,3 +87,36 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update verified HaGeZi feeds and checksums"
           git push origin HEAD:"$GITHUB_REF"
+      - name: Verify published files and upstream freshness
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VALIDATED_REVISION: ${{ steps.validate.outputs.revision }}
+        run: |
+          set -eu
+          git fetch --no-tags --quiet --depth=1 origin "$GITHUB_REF"
+          git diff --exit-code --quiet HEAD FETCH_HEAD -- LICENSE feeds || {
+            echo "::error::The remote feed snapshot differs from the verified files."
+            exit 1
+          }
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+
+          index = json.loads(Path("feeds/manifest.json").read_bytes())
+          if index["revision"] != os.environ["VALIDATED_REVISION"] or len(index["outputs"]) != 19:
+              raise ValueError("Published manifest does not match the validated revision")
+          for name, expected in index["outputs"].items():
+              if hashlib.sha256((Path("feeds") / name).read_bytes()).hexdigest() != expected:
+                  raise ValueError("Published feed checksum mismatch")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
+              print("Verified 19 published files at HaGeZi revision " + index["revision"], file=output)
+          PY
+          latest=$(gh api repos/hagezi/dns-blocklists/commits/main -H 'Accept: application/vnd.github.sha')
+          if [ "$latest" != "$VALIDATED_REVISION" ]; then
+            echo "::warning title=Upstream advanced::A newer HaGeZi revision is pending the next check."
+            echo "A newer upstream revision is pending." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "The published snapshot matches upstream at the final check." >> "$GITHUB_STEP_SUMMARY"
+          fi
