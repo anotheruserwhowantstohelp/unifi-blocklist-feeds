@@ -118,23 +118,58 @@ def prepare(key):
         print(name, len(part))
 
 
+COMBINED_KEYS = {"hoster", "dyndns"} | {"native." + name for name in NATIVE.split()}
+EXPECTED_FILES = set("combined.txt dyndns.txt hoster.txt native-amazon.txt native-apple.txt native-huawei.txt native-lgwebos.txt native-oppo-realme.txt native-roku.txt native-samsung.txt native-tiktok-extended.txt native-tiktok.txt native-vivo.txt native-winoffice.txt native-xiaomi.txt pro-mini-1.txt pro-mini-2.txt tif-ipv4.txt tif-mini-1.txt tif-mini-2.txt".split())
+
+
+def prepare_combined():
+    require(len(COMBINED_KEYS) == 14 and COMBINED_KEYS <= records.keys(), "Unexpected combined sources")
+    domains = set()
+    notes = ["# Title: HaGeZi combined Badware, DynDNS and Native Trackers",
+             "# Modified 2026-12-25. Exact domains merged, deduplicated and sorted.",
+             "# Source: https://github.com/hagezi/dns-blocklists/tree/" + SHA,
+             "# License: GPL-3.0. See LICENSE. No warranty.",
+             "# Multi PRO mini, TIF mini and TIF IPv4 are separate feeds."]
+    for key in sorted(COMBINED_KEYS):
+        payload = files[key.replace(".", "-") + ".txt"]
+        require(digest(payload) == records[key]["sha256"], "Unexpected combined input")
+        rows = payload.decode("utf-8").splitlines()
+        values = {s for s in rows if s and not s.startswith("#")}
+        require(len(values) == records[key]["count"], "Combined input count mismatch")
+        domains.update(values)
+        notes.append("# Input: " + records[key]["source"] + " (" + records[key]["version"] + ")")
+        for line in rows:
+            if line.startswith(("# Copyright", "# License:", "# Disclaimer:")) and line not in notes:
+                notes.append(line)
+    require(0 < len(domains) <= 100000, "Combined feed exceeds list capacity")
+    require(len(domains) >= 0.8 * previous.get("combined_count", 0), "Combined feed shrank by over 20%")
+    notes.append(f"# Number of entries: {len(domains)}")
+    combined = ("\n".join(notes + sorted(domains)) + "\n").encode("utf-8")
+    entries = [s for s in combined.decode("utf-8").splitlines() if not s.startswith("#")]
+    require(entries == sorted(domains), "Combined feed validation failed")
+    files["combined.txt"] = combined
+    print("combined", len(entries))
+    return len(entries)
+
+
 def intact():
     hashes = previous.get("outputs", {})
-    return (previous.get("revision") == SHA and len(hashes) == 19
+    return (previous.get("revision") == SHA and set(hashes) == EXPECTED_FILES
             and previous.get("builder") == digest(Path(__file__).read_bytes())
             and Path("LICENSE").is_file() and digest(Path("LICENSE").read_bytes()) == LICENSE
             and all((OUT / k).is_file() and digest((OUT / k).read_bytes()) == v for k, v in hashes.items()))
 
 
 if intact():
-    print("Upstream revision and 19 verified files unchanged")
+    print("Upstream revision and 20 verified files unchanged")
     sys.exit(0)
 license_data = fetch("LICENSE")
 require(digest(license_data) == LICENSE, "Review upstream license change")
 for key in KEYS:
     prepare(key)
-require(len(files) == 19, "Unexpected output count")
-manifest = {"revision": SHA, "builder": digest(Path(__file__).read_bytes()), "sources": records,
+combined_count = prepare_combined()
+require(set(files) == EXPECTED_FILES, "Unexpected output file set")
+manifest = {"revision": SHA, "combined_count": combined_count, "builder": digest(Path(__file__).read_bytes()), "sources": records,
             "outputs": {k: digest(v) for k, v in files.items()}}
 OUT.mkdir(exist_ok=True)
 Path("LICENSE").write_bytes(license_data)
