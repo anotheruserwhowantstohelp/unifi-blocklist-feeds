@@ -105,13 +105,37 @@ jobs:
           from pathlib import Path
 
           index = json.loads(Path("feeds/manifest.json").read_bytes())
-          if index["revision"] != os.environ["VALIDATED_REVISION"] or len(index["outputs"]) != 19:
+          expected_names = set("dyndns.txt hoster.txt native-amazon.txt native-apple.txt native-huawei.txt native-lgwebos.txt native-oppo-realme.txt native-roku.txt native-samsung.txt native-tiktok-extended.txt native-tiktok.txt native-vivo.txt native-winoffice.txt native-xiaomi.txt pro-mini-1.txt pro-mini-2.txt tif-ipv4.txt tif-mini-1.txt tif-mini-2.txt".split())
+          builder = hashlib.sha256(Path("build.py").read_bytes()).hexdigest()
+          if builder != "08d728223b8b44946c5a7b853eeb1e37fba9094ef2cbeaf02b426f4aa7518cae":
+              expected_names.add("combined.txt")
+          if index["builder"] != builder or set(index["outputs"]) != expected_names:
+              raise ValueError("Unexpected builder or feed file set")
+          if index["revision"] != os.environ["VALIDATED_REVISION"]:
               raise ValueError("Published manifest does not match the validated revision")
           for name, expected in index["outputs"].items():
               if hashlib.sha256((Path("feeds") / name).read_bytes()).hexdigest() != expected:
                   raise ValueError("Published feed checksum mismatch")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
-              print("Verified 19 published files at HaGeZi revision " + index["revision"], file=output)
+              print(f"Verified {len(expected_names)} published files at HaGeZi revision " + index["revision"], file=output)
+              def domains(name):
+                  rows = (Path("feeds") / name).read_text(encoding="utf-8").splitlines()
+                  return [row for row in rows if row and not row.startswith("#")]
+
+              def report(label, items):
+                  values = sorted(set(items))
+                  sha = hashlib.sha256(("\n".join(values) + "\n").encode()).hexdigest()
+                  print(f"- {label} | {len(values)} unique entries | SHA-256 {sha}", file=output)
+
+              if "combined.txt" in expected_names:
+                  parts = [k for k in expected_names if k.startswith("native-") or k in ("hoster.txt", "dyndns.txt")]
+                  union = {value for key in parts for value in domains(key)}
+                  if len(parts) != 14 or domains("combined.txt") != sorted(union):
+                      raise ValueError("Combined feed differs from its source union")
+                  report("Combined", union)
+              for label in ("pro-mini", "tif-mini"):
+                  report(label, domains(label + "-1.txt") + domains(label + "-2.txt"))
+              report("TIF IPv4", domains("tif-ipv4.txt"))
           PY
           latest=$(gh api repos/hagezi/dns-blocklists/commits/main -H 'Accept: application/vnd.github.sha')
           if [ "$latest" != "$VALIDATED_REVISION" ]; then
