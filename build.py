@@ -4,7 +4,10 @@ import ipaddress
 import json
 import re
 import sys
+import time
+from http.client import IncompleteRead
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 SHA = sys.argv[1]
@@ -31,13 +34,36 @@ def fetch(path):
     if len(sys.argv) == 3:
         return (Path(sys.argv[2]) / path).read_bytes()
     url = BASE + path
-    with urlopen(Request(url, headers={"User-Agent": "blocklist-feed-builder/1"}), timeout=40) as response:
-        if response.status != 200 or response.geturl() != url:
-            raise ValueError("Unexpected upstream response")
-        data = response.read(16_000_001)
-    if not 0 < len(data) <= 16_000_000:
-        raise ValueError("Invalid download size")
-    return data
+    delays = (5, 15, 30)
+    for attempt in range(len(delays) + 1):
+        try:
+            request = Request(url, headers={"User-Agent": "blocklist-feed-builder/1"})
+            with urlopen(request, timeout=40) as response:
+                if response.status != 200 or response.geturl() != url:
+                    raise ValueError("Unexpected upstream response")
+                data = response.read(16_000_001)
+                if not 0 < len(data) <= 16_000_000:
+                    raise ValueError("Invalid download size")
+                if response.headers.get("Content-Length") is not None:
+                    if len(data) != int(response.headers["Content-Length"]):
+                        raise IncompleteRead(data)
+                return data
+        except HTTPError as exc:
+            exc.close()
+            if exc.code not in (408, 429, 500, 502, 503, 504) or attempt == len(delays):
+                raise
+            reason = f"HTTP {exc.code}"
+            retry_after = exc.headers.get("Retry-After", "0").strip()
+            if not retry_after.isdecimal() or int(retry_after) > 60:
+                raise
+            delay = max(delays[attempt], int(retry_after))
+        except (URLError, TimeoutError, ConnectionError, IncompleteRead) as exc:
+            if attempt == len(delays):
+                raise
+            reason = type(exc).__name__
+            delay = delays[attempt]
+        print(f"{path} download failed ({reason}). Retry {attempt + 1}/3 in {delay}s.", flush=True)
+        time.sleep(delay)
 
 
 def require(test, reason):
