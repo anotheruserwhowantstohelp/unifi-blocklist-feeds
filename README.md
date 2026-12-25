@@ -32,7 +32,11 @@ A domain firewall rule can affect other websites sharing the same IP address. Te
 
 ## Updates and verification
 
-GitHub Actions checks HaGeZi’s main branch at minute zero of every hour in UTC. GitHub can delay a run. Each gateway has its own download schedule.
+GitHub Actions requests a refresh at 17 minutes past each hour, in UTC. GitHub can delay or skip scheduled runs. You can also start a check manually from Actions. Temporary download failures get up to three retries against the same upstream revision. A failed validation leaves the last verified feeds in place.
+
+Each run checks recent workflow history. GitHub Actions shows a warning when the last scheduled run is at least 90 minutes old, at least two hours have passed since the last successful scheduled or overall check, or history is unavailable. A schedule outage can only be detected once a run starts. The run summary records the upstream revision after verifying the published files and flags any newer revision awaiting publication.
+
+Each gateway has its own download schedule. Refreshing a Network List does not update a separate DNS blocklist that was populated by manual import.
 
 The [builder](build.py) reads one upstream revision at a time. It verifies syntax, entry counts, duplicate entries and the size of each output before committing the entire update. If validation fails, the previous files stay available. The [manifest](feeds/manifest.json) records the revision, original paths, source counts and SHA-256 checksums.
 
