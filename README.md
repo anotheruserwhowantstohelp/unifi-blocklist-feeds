@@ -1,6 +1,6 @@
 # HaGeZi feeds for UniFi Network Lists
 
-[HaGeZi](https://github.com/hagezi/dns-blocklists) maintains the original blocklists. This independent project makes 17 of those feeds available as 19 plain-text files. The two largest domain lists are divided into pairs to fit UniFi’s 100,000-entry limit per list.
+[HaGeZi](https://github.com/hagezi/dns-blocklists) maintains the original blocklists. This independent project makes 17 of those feeds available as 20 plain-text files including one deduplicated bundle. The two largest domain lists are divided into pairs to fit UniFi’s 100,000-entry limit per list.
 
 ## Choose a feed
 
@@ -8,6 +8,7 @@ Copy the **Raw** link for a subscription. Use **Domain** for the domain files an
 
 | HaGeZi list | Type | Download |
 | --- | --- | --- |
+| Combined Badware, DynDNS and all 12 Native lists | Domain | [Raw](https://raw.githubusercontent.com/anotheruserwhowantstohelp/unifi-blocklist-feeds/main/feeds/combined.txt) |
 | Multi PRO mini 1 of 2 | Domain | [Raw](https://raw.githubusercontent.com/anotheruserwhowantstohelp/unifi-blocklist-feeds/main/feeds/pro-mini-1.txt) |
 | Multi PRO mini 2 of 2 | Domain | [Raw](https://raw.githubusercontent.com/anotheruserwhowantstohelp/unifi-blocklist-feeds/main/feeds/pro-mini-2.txt) |
 | TIF mini 1 of 2 | Domain | [Raw](https://raw.githubusercontent.com/anotheruserwhowantstohelp/unifi-blocklist-feeds/main/feeds/tif-mini-1.txt) |
@@ -30,6 +31,8 @@ Copy the **Raw** link for a subscription. Use **Domain** for the domain files an
 
 A domain firewall rule can affect other websites sharing the same IP address. Test with a limited source before wider use. Badware Hoster and DynDNS can affect legitimate hosted sites. The two TikTok lists overlap.
 
+Use the combined feed in place of its 14 component subscriptions when you want all of them. It includes Xiaomi, both TikTok sources and the joint OPPO/Realme source. Exact duplicates are removed and subdomains are preserved. The original URLs remain available. Multi PRO mini, TIF mini and TIF IPv4 stay separate.
+
 ## Updates and verification
 
 GitHub Actions requests a refresh at 17 minutes past each hour, in UTC. GitHub can delay or skip scheduled runs. You can also start a check manually from Actions. Temporary download failures get up to three retries against the same upstream revision. A failed validation leaves the last verified feeds in place.
@@ -40,7 +43,11 @@ Each gateway has its own download schedule. Refreshing a Network List does not u
 
 The [builder](build.py) reads one upstream revision at a time. It verifies syntax, entry counts, duplicate entries and the size of each output before committing the entire update. If validation fails, the previous files stay available. The [manifest](feeds/manifest.json) records the revision, original paths, source counts and SHA-256 checksums.
 
+For a private comparison, take one entry per line, discard blank and comment lines, remove exact duplicates, sort in ASCII order and include a final LF. Compare the SHA-256 digest of that UTF-8 text with the workflow run summary. The manifest hashes include the complete published files with headers.
+
 ## Source, changes and license
+
+On 2026-12-25 this project added an exact union of Badware, DynDNS and all 12 Native sources from the same upstream revision. The builder retains individual inputs and only publishes the verified bundle alongside them.
 
 All list data comes from [HaGeZi DNS Blocklists](https://github.com/hagezi/dns-blocklists). Please report classification issues to [HaGeZi](https://github.com/hagezi/dns-blocklists/issues). See the [upstream disclaimer](https://github.com/hagezi/dns-blocklists#disclaimer).
 
