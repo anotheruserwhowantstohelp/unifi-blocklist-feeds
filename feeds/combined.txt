@@ -1,25 +1,25 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/a3a9747c7cbba1f53de54d6773c25967e97230ca
+# Source: https://github.com/hagezi/dns-blocklists/tree/a74517bde889cd0bb45ccdd251e4c9514aa87f26
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1225.1517.07)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Input: wildcard/hoster-onlydomains.txt (2026.1225.0743.43)
-# Input: wildcard/native.amazon-onlydomains.txt (2026.1218.2217.30)
+# Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
 # Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
-# Input: wildcard/native.lgwebos-onlydomains.txt (2026.1218.2218.25)
+# Input: wildcard/native.lgwebos-onlydomains.txt (2026.1225.2219.38)
 # Input: wildcard/native.oppo-realme-onlydomains.txt (2026.1218.2218.44)
 # Input: wildcard/native.roku-onlydomains.txt (2026.1211.2218.41)
 # Input: wildcard/native.samsung-onlydomains.txt (2026.1218.2219.17)
-# Input: wildcard/native.tiktok-onlydomains.txt (2026.1218.2218.00)
-# Input: wildcard/native.tiktok.extended-onlydomains.txt (2026.1220.1430.50)
+# Input: wildcard/native.tiktok-onlydomains.txt (2026.1225.2219.15)
+# Input: wildcard/native.tiktok.extended-onlydomains.txt (2026.1225.2219.27)
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
-# Input: wildcard/native.winoffice-onlydomains.txt (2026.1218.2217.38)
-# Input: wildcard/native.xiaomi-onlydomains.txt (2026.1219.1758.58)
-# Number of entries: 7106
+# Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
+# Input: wildcard/native.xiaomi-onlydomains.txt (2026.1225.2220.07)
+# Number of entries: 7101
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -895,7 +895,6 @@ astraltech.org
 asuscomm.com
 at-ad-lgsmartad-com.aws-prd.net
 at-band-camp.net
-at-beta.amazon-adsystem.com
 at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
 at-rdx2-lgtvsdp-com.aws-prd.net
@@ -4239,7 +4238,6 @@ measure.office.com.homeonair.net
 measure.office.net
 measure.office.net.edgesuite.net
 measure.office.net.homeonair.net
-measure.office.net.intern.schreinereistumpf.de
 measure.office.net.wifi.microdoc.com
 mecalco.com
 medbury.com
@@ -4877,7 +4875,6 @@ o-r.kr
 o.gp
 o.xbox.com
 o2o.api.xiaomi.com
-o365diagtelemetry.trafficmanager.net
 obus-cn.dc.heytapmobi.com
 obus-conf-cn.heytapmobi.com
 obus-conf-fr.heytapmobile.com
@@ -5040,7 +5037,6 @@ oyn.at
 ozq.de
 p-e.kr
 p.gp
-p.sec.miui.com
 p.www.xiaomi.com
 p16-ad-va.ibyteimg.com
 p16-ad-va.tiktokcdn.com
@@ -5530,7 +5526,6 @@ rtlog16-normal-useast5.tiktokv.us
 rtlog16-normal-useast8.tiktokv.us
 rtlog16-normal-useast8.us.tiktokv.com
 rtlog16-normal-useastred.tiktokv.eu
-rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 rtlog16-normal-zr-alisg.tiktokv.com
 rtlog16-normal-zr-useast1a.tiktokv.com
 rtlog16-normal-zr.tiktokv.com
