@@ -1,6 +1,6 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/a74517bde889cd0bb45ccdd251e4c9514aa87f26
+# Source: https://github.com/hagezi/dns-blocklists/tree/cc8b562b87ca39526320edccb309903312a37344
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1225.1517.07)
