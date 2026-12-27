@@ -1,12 +1,12 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/d4e5583a4777858b70f09827c6739f07d54adb5b
+# Source: https://github.com/hagezi/dns-blocklists/tree/4609d089e0f1cededfbc2ed13cb20ff4a851774d
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1225.1517.07)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
-# Input: wildcard/hoster-onlydomains.txt (2026.1225.0743.43)
+# Input: wildcard/hoster-onlydomains.txt (2026.1226.2258.01)
 # Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
 # Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
@@ -19,7 +19,7 @@
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1225.2220.07)
-# Number of entries: 7101
+# Number of entries: 7100
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -2378,7 +2378,6 @@ f11.us
 f3322.net
 f3322.org
 facebookid.live
-faceboook-app.com
 facepl.com
 fagdns.com
 fairuse.org
