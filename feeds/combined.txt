@@ -1,9 +1,9 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/92b3fcb16ae6606160e950d39a52eb4119769a86
+# Source: https://github.com/hagezi/dns-blocklists/tree/94496b9731cb83671295f2903556b3d98c503370
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
-# Input: wildcard/dyndns-onlydomains.txt (2026.1225.1517.07)
+# Input: wildcard/dyndns-onlydomains.txt (2026.1228.0811.29)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Input: wildcard/hoster-onlydomains.txt (2026.1226.2258.01)
@@ -19,7 +19,7 @@
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1225.2220.07)
-# Number of entries: 7100
+# Number of entries: 7102
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -5249,6 +5249,7 @@ portal.lc
 portchecktool.com
 portfwd.com
 portmap.host
+portrelay.com
 pory.app
 possessed.us
 powerpoint-telemetry.officeapps.live.com
@@ -6890,6 +6891,7 @@ whyboner.com
 whyi.org
 wicp.net
 wicp.vip
+wificam.org
 wifizone.org
 wikaba.com
 wiki.gd
