@@ -1,6 +1,6 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/94496b9731cb83671295f2903556b3d98c503370
+# Source: https://github.com/hagezi/dns-blocklists/tree/c80e2fac15f442e0f00a69a5eb7b41187561d7f3
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1228.0811.29)
@@ -18,8 +18,8 @@
 # Input: wildcard/native.tiktok.extended-onlydomains.txt (2026.1225.2219.27)
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
-# Input: wildcard/native.xiaomi-onlydomains.txt (2026.1225.2220.07)
-# Number of entries: 7102
+# Input: wildcard/native.xiaomi-onlydomains.txt (2026.1228.2045.09)
+# Number of entries: 7111
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -636,6 +636,7 @@ am-rdx2-lgtvsdp-com.aws-prd.net
 am-strand.de
 amarillozoo.com
 americanunfinished.com
+ams-howl.api.intl.miui.com
 amsprich.com
 amurt.org.uk
 amz.run
@@ -746,6 +747,7 @@ api-id.game.heytapmobile.com
 api-id.play.heytapmobile.com
 api-id.theme.heytapmobi.com
 api-id.theme.heytapmobile.com
+api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 api.accelerator.intl.miui.com
 api.ads.xiaomi.com
@@ -771,6 +773,7 @@ api.micloud.xiaomi.net
 api.mintbrs.intl.miui.com
 api.miui.security.xiaomi.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 api.runestone.samsung.com
 api.sec.miui.com
 api.setting.intl.miui.com
@@ -2343,6 +2346,7 @@ events.data.msn.cn
 events.data.msn.com
 events.data.trafficmanager.net
 events.miui.com
+events.viuing.io
 eventservice.trafficmanager.net
 everton.com
 evils.in
@@ -3259,6 +3263,7 @@ inbox24.net
 inbox24.org
 inc-visio-telemetry.officeapps.live.com
 inc.gs
+ind-howl.api.intl.miui.com
 independentonline.ro
 indevs.in
 india.miui.com
@@ -3555,6 +3560,8 @@ k.gp
 k.vu
 k1.cx
 k22.su
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 kalbas.com.vn
 kanda.ru
 kann-helfen.de
@@ -3872,6 +3879,7 @@ log-va.capcutapi.com.ttdns2.com
 log-va.tiktokv.com
 log.byteoversea.com
 log.capcutapi.us
+log.lscreenc.com
 log.snssdk.com
 log.tiktokv.com
 log.tiktokv.eu
@@ -4341,8 +4349,6 @@ mistat.xiaomi.com.mgslb.com
 mistermousepotato.com
 mit-wenig-geld.de
 mithrandir.us
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.net
 mixh.jp
 mixturecloud.com
@@ -4484,6 +4490,7 @@ moonangel.com
 mooo.com
 mooo.info
 morganisageek.org
+mos-howl.api.intl.miui.com
 moy.kr
 mp3.cr
 mqs-log.miui.com
@@ -5925,6 +5932,7 @@ sgaws-mcs.byteoversea.com
 sgee-log.byteoversea.com
 sgee-mcs.byteoversea.com
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 sgtus1-excel-telemetry-vip.officeapps.live.com
 sgtus1-powerpoint-telemetry-vip.officeapps.live.com
 sgtus1-word-telemetry-vip.officeapps.live.com
@@ -6147,6 +6155,7 @@ stormloader.com
 stormpages.com
 stoupin.ru
 strangled.net
+stream.feedcoopapi.com
 stream.snssdk.com
 stroyexpert.org
 stsdk.vivoglobal.com
