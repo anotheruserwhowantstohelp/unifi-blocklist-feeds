@@ -5,8 +5,8 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 29 Dec 2026 03:14 UTC
-# Version: 2026.1229.0314.14
+# Last modified: 30 Dec 2026 15:19 UTC
+# Version: 2026.1230.1519.59
 # Syntax: Domains (without subdomains)
 # Number of entries: 1894
 #
@@ -102,7 +102,6 @@ id.web.id
 404.mn
 416nvr.com
 4dq.com
-4khdcamera.com
 4mydomain.com
 4nmn.com
 4pu.com
@@ -759,6 +758,7 @@ from-wa.com
 from-wi.com
 from-wv.com
 from-wy.com
+ftp.sh
 ftp1.biz
 ftpaccess.cc
 ftpserver.biz
@@ -1530,6 +1530,7 @@ sandmeiers.ch
 sannon-stamm.com
 saves-the-whales.com
 scay.net
+schrottspiele.de
 scieron.com
 scottlewisonline.com
 scottstreit.com
@@ -1581,7 +1582,6 @@ servernux.com
 serverpit.com
 serverthuis.com
 servesarcasm.com
-serveto.me
 serveuser.com
 serveusers.com
 servevent.com

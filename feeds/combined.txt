@@ -1,9 +1,9 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/4a6bc98bb31087d250d839ae07893c6e921fda10
+# Source: https://github.com/hagezi/dns-blocklists/tree/b061943334a20da4c6daa6ae9efb16e74a1b5551
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
-# Input: wildcard/dyndns-onlydomains.txt (2026.1229.0314.14)
+# Input: wildcard/dyndns-onlydomains.txt (2026.1230.1519.59)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Input: wildcard/hoster-onlydomains.txt (2026.1230.0255.58)
@@ -163,7 +163,6 @@
 4dq.com
 4everland.app
 4everland.io
-4khdcamera.com
 4kp.de
 4mydomain.com
 4nmn.com
@@ -2700,6 +2699,7 @@ frontier32-normal-ie.tiktokv.eu
 frontier32-normal-useast1a.tiktokv.com
 frontier32-normal-useast2a.tiktokv.com
 frontier32-normal.tiktokv.com
+ftp.sh
 ftp1.biz
 ftpaccess.cc
 ftpserver.biz
@@ -5792,6 +5792,7 @@ sca.samsung.com
 scay.net
 schmust.de
 schoolrack.com
+schrottspiele.de
 scienceontheweb.net
 scieron.com
 scottlewisonline.com
@@ -5895,7 +5896,6 @@ servernux.com
 serverpit.com
 serverthuis.com
 servesarcasm.com
-serveto.me
 serveuser.com
 serveusers.com
 servevent.com
