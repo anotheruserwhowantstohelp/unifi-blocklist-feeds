@@ -1,12 +1,12 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/c1385cc6a50beacc359d16e8ffb194a82adc9c0f
+# Source: https://github.com/hagezi/dns-blocklists/tree/4a6bc98bb31087d250d839ae07893c6e921fda10
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1229.0314.14)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
-# Input: wildcard/hoster-onlydomains.txt (2026.1226.2258.01)
+# Input: wildcard/hoster-onlydomains.txt (2026.1230.0255.58)
 # Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
 # Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
@@ -19,7 +19,7 @@
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1228.2045.09)
-# Number of entries: 7111
+# Number of entries: 7110
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -2577,7 +2577,6 @@ freeweb.me
 freewebhosting4u.com
 freewebhostingarea.com
 freewebpages.org
-freewebportal.com
 freewebs.com
 freewebsitehosting.com
 freewebspace.com

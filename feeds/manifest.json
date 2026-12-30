@@ -1,10 +1,10 @@
 {
   "builder": "b8c9ed803a0c5e2f92d66b55ea5cd4ef741bc0e9b261e58b5cf92633fb5fee77",
-  "combined_count": 7111,
+  "combined_count": 7110,
   "outputs": {
-    "combined.txt": "a7ca308b37073ba0c81dead61902f509514b6d711740cefecceed3cb5881b660",
+    "combined.txt": "7b9b8b9acc4963899e180556a63b7d33ccab79d2f9112ce76d099fdf03efd98c",
     "dyndns.txt": "e8de9111e2e855878bc5902f15260b1443e0cc1f8c693dd77ab62e0ee9a290d7",
-    "hoster.txt": "8c9df98484ba6dbef6c5e690826c0a2d21292ba10dda765b0e55e632ff75c85d",
+    "hoster.txt": "53b6e9d6e0a7dc094e307a76849e4dbd2bb71ef652398a46d579e0c2a8d19988",
     "native-amazon.txt": "0703a169b4a7a54a1ca678235c632d6e6a34a8ac6b4bed9425fe9708e82f5b8a",
     "native-apple.txt": "cb58800d0effe78a4ac52e4cb5490441f4a6f980be0970008625a2d83d614e6a",
     "native-huawei.txt": "85e9c89e072dbecfa4c737531bb9a831f4ca86a3d20f18c80e69e774b96e554b",
@@ -17,13 +17,13 @@
     "native-vivo.txt": "893fe760641bd3569d92f7f59524c02a860b4ad3f3e1806fd75148bfed6c9b58",
     "native-winoffice.txt": "ee49817a572ae9d04ad764f579c300774f0cc6ef000731520edc98da18d72919",
     "native-xiaomi.txt": "0ae95a5b4bfb22eef19731dc871b786b38a728f38349be4777eb531335756c7a",
-    "pro-mini-1.txt": "cee3b1cc85e904c4eca5d57d0fff56291bb87f27284274b2f45ded5c6f1fd250",
-    "pro-mini-2.txt": "67c2b67eabf4c956c0372c05e27e5c6b59d27e462b9b3180b8abc95352ebe73f",
-    "tif-ipv4.txt": "21ae48a55e58122f7acb1d6deb0c3610ba86b1dc5c17693a1547e0eb4c523064",
-    "tif-mini-1.txt": "36069492b38b9fccf2eccf7d720e7e8b45ed072b4e8eb7796662c768a137aae4",
-    "tif-mini-2.txt": "de266278f02727caf9b02c0d8ff4d8622416d5ed90460a5c90eaefc3af242649"
+    "pro-mini-1.txt": "bb62357e85d1cec971e59f74e2e233965546dae7fe3186d4c3b0ded21fc45b48",
+    "pro-mini-2.txt": "d3eec514498628db2925284b1cde4749a3f06a33296def0ac5cda589cb49f820",
+    "tif-ipv4.txt": "66cd45d0bcd435e9d8e50c6792b1ce1a260b5c8fadc3a35e86869a58f6d141a8",
+    "tif-mini-1.txt": "722e098b18614bc908f4cb093033ff5e46626ed37812baa725b185239744234e",
+    "tif-mini-2.txt": "0e7e95a9cfd3886ad7e95c19cf4ccbe6e548afe59c3a2031f43b7c17cc3308fd"
   },
-  "revision": "c1385cc6a50beacc359d16e8ffb194a82adc9c0f",
+  "revision": "4a6bc98bb31087d250d839ae07893c6e921fda10",
   "sources": {
     "dyndns": {
       "count": 1894,
@@ -32,14 +32,14 @@
       "version": "2026.1229.0314.14"
     },
     "hoster": {
-      "count": 1375,
-      "sha256": "8c9df98484ba6dbef6c5e690826c0a2d21292ba10dda765b0e55e632ff75c85d",
+      "count": 1374,
+      "sha256": "53b6e9d6e0a7dc094e307a76849e4dbd2bb71ef652398a46d579e0c2a8d19988",
       "source": "wildcard/hoster-onlydomains.txt",
-      "version": "2026.1226.2258.01"
+      "version": "2026.1230.0255.58"
     },
     "ipv4": {
-      "count": 38105,
-      "sha256": "21ae48a55e58122f7acb1d6deb0c3610ba86b1dc5c17693a1547e0eb4c523064",
+      "count": 38114,
+      "sha256": "66cd45d0bcd435e9d8e50c6792b1ce1a260b5c8fadc3a35e86869a58f6d141a8",
       "source": "ips/tif.txt"
     },
     "native.amazon": {
@@ -115,16 +115,16 @@
       "version": "2026.1228.2045.09"
     },
     "pro.mini": {
-      "count": 122436,
-      "sha256": "69463f47a4026baa52dfe2ee17d5b79c890fe5fb4cea2d4f34aaa68a02d61a89",
+      "count": 122381,
+      "sha256": "45251b91376dba0396edca5c591730eef0c6edb86c73072fd80b3449a8db7c9b",
       "source": "wildcard/pro.mini-onlydomains.txt",
-      "version": "2026.1229.2304.50"
+      "version": "2026.1230.0303.39"
     },
     "tif.mini": {
-      "count": 130339,
-      "sha256": "c935183299a19667596e51766eb2fca772bb0fb08fd0c978ca95b036091c9a75",
+      "count": 130271,
+      "sha256": "fc62a4df06bd477038c9d6ea94b0b385d681bbd7b2a7048da6f09c3453b6668e",
       "source": "wildcard/tif.mini-onlydomains.txt",
-      "version": "2026.1229.2253.59"
+      "version": "2026.1230.0254.25"
     }
   }
 }
