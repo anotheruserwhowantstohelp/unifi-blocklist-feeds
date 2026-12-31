@@ -1,12 +1,12 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/b061943334a20da4c6daa6ae9efb16e74a1b5551
+# Source: https://github.com/hagezi/dns-blocklists/tree/76269ce0a7bf958c3919603a8aac8b3a46e6d286
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1230.1519.59)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
-# Input: wildcard/hoster-onlydomains.txt (2026.1230.0255.58)
+# Input: wildcard/hoster-onlydomains.txt (2026.1230.1859.50)
 # Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
 # Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
@@ -19,7 +19,7 @@
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1228.2045.09)
-# Number of entries: 7110
+# Number of entries: 7109
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -2170,7 +2170,6 @@ easydns.com
 easydns.info
 easydns.net
 easydns.org
-easyfreehosting.com
 eating-organic.net
 eatuo.com
 eaus2watcab01.blob.core.windows.net
