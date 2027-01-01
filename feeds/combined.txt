@@ -1,12 +1,12 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/5ac27a8d9f90663d547dd56a9460479d55e4b884
+# Source: https://github.com/hagezi/dns-blocklists/tree/3e2fd9ed3dc031b3ab4e91beae4a8d26010bc97b
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2026.1231.0807.49)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
-# Input: wildcard/hoster-onlydomains.txt (2026.1231.0255.49)
+# Input: wildcard/hoster-onlydomains.txt (2027.0101.0256.27)
 # Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
 # Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
@@ -19,7 +19,7 @@
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1228.2045.09)
-# Number of entries: 7109
+# Number of entries: 7110
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -1087,6 +1087,7 @@ blogspot.co
 blogspot.co.at
 blogspot.co.id
 blogspot.co.il
+blogspot.co.in
 blogspot.co.ke
 blogspot.co.nz
 blogspot.co.uk
