@@ -1,12 +1,12 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/76269ce0a7bf958c3919603a8aac8b3a46e6d286
+# Source: https://github.com/hagezi/dns-blocklists/tree/5ac27a8d9f90663d547dd56a9460479d55e4b884
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
-# Input: wildcard/dyndns-onlydomains.txt (2026.1230.1519.59)
+# Input: wildcard/dyndns-onlydomains.txt (2026.1231.0807.49)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
-# Input: wildcard/hoster-onlydomains.txt (2026.1230.1859.50)
+# Input: wildcard/hoster-onlydomains.txt (2026.1231.0255.49)
 # Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
 # Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
@@ -1062,6 +1062,7 @@ blog-advertising-v2-qa.us-east-1.dev.msc.roku.com
 blog-advertising-v2.us-east-1.msc.roku.com
 blog-advertising.msc.roku.com
 blog-online.eu
+blog.co.uk
 blog.lc
 blogcheese.com
 blogdns.com
@@ -2240,6 +2241,7 @@ epicmilk.com
 epizy.com
 epoch-id.cdo.heytapmobi.com
 er-rdx2-lgtvsdp-com.aws-prd.net
+erke.biz.tr
 erlegen.de
 err-up.vivoglobal.com
 err.up.vivoglobal.com
@@ -3749,7 +3751,6 @@ lihi3.cc
 likes-pie.com
 likescandy.com
 likesyou.org
-limit.org.uk
 line.pm
 link.ac
 linkcyb.org
@@ -4760,7 +4761,6 @@ netlord.de
 netmask.ca
 netten.ru
 networkguru.com
-networkoutpost.com
 netz.tl
 nevalain.ru
 newmail.ru

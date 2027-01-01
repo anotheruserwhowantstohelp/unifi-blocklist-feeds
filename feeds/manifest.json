@@ -2,9 +2,9 @@
   "builder": "b8c9ed803a0c5e2f92d66b55ea5cd4ef741bc0e9b261e58b5cf92633fb5fee77",
   "combined_count": 7109,
   "outputs": {
-    "combined.txt": "446cee2d3693ac0305955f196dda495950e8a4a79e1e03cd99c1d35bb3c20edf",
-    "dyndns.txt": "ae5f383e1f61d6b8ff2698318b888ae730e406ea5b3ce976b41ac862a6ce290f",
-    "hoster.txt": "84e5468ad994400877be249a40c8b7f1647cafce1796fa4e497dcca338ccdac4",
+    "combined.txt": "313460bd77c083fa68a348702c6b4b71f4b72612ce00b5267abf38589fecd9a9",
+    "dyndns.txt": "2c3f59c8053a6bb12430c2ad60786bce0054e46bf13fbb2fe62eccadcdd811d9",
+    "hoster.txt": "9f4e392776390e04a8f2d82133d14d527937c60c86d0de23956d159d76a8206c",
     "native-amazon.txt": "0703a169b4a7a54a1ca678235c632d6e6a34a8ac6b4bed9425fe9708e82f5b8a",
     "native-apple.txt": "cb58800d0effe78a4ac52e4cb5490441f4a6f980be0970008625a2d83d614e6a",
     "native-huawei.txt": "85e9c89e072dbecfa4c737531bb9a831f4ca86a3d20f18c80e69e774b96e554b",
@@ -17,29 +17,29 @@
     "native-vivo.txt": "893fe760641bd3569d92f7f59524c02a860b4ad3f3e1806fd75148bfed6c9b58",
     "native-winoffice.txt": "ee49817a572ae9d04ad764f579c300774f0cc6ef000731520edc98da18d72919",
     "native-xiaomi.txt": "0ae95a5b4bfb22eef19731dc871b786b38a728f38349be4777eb531335756c7a",
-    "pro-mini-1.txt": "0d19e59c2c6d484d6f90e97af3c7d4d0f804bfa82d73471fc8eefa8f9d5249e2",
-    "pro-mini-2.txt": "2d38e17729b973c8162ee5a966cffb7c1c84f5c9995b1e7f17ee2b4245ae261e",
-    "tif-ipv4.txt": "8d2f6e066677a74ee48e086c59f6ded7afc4442c535b7e16b827cda7b7ce08ca",
-    "tif-mini-1.txt": "9985601f8d8ceaaaddeaac94d8f6986c5f95d196d47e8e289f8b1a575c8781ed",
-    "tif-mini-2.txt": "5b158371e7bc416325b4db69d7d9ea4b827c30a0af96831b6dde0c357f00f90c"
+    "pro-mini-1.txt": "048b56fe1cc9783ad234cfde50d8d0b446e41f6cdf56b3a4db618f2d37ac86d8",
+    "pro-mini-2.txt": "a3da3c7a8e8306f349fe03ef2205b7d67abe4b4e78cd58f129e2e87d4b50a66d",
+    "tif-ipv4.txt": "e3a9cd2aafa13a0df985e6a7fc81b9beb41fd1bf81cca04269ce7c0ace9bb908",
+    "tif-mini-1.txt": "0fcc874b03954d3da947f8dae65a1e874f3f5327aec6d676a3555e0da7330db4",
+    "tif-mini-2.txt": "5369d9bda8a2da6a093848e496374c9c144c7f8885066798445abe5d21280a95"
   },
-  "revision": "76269ce0a7bf958c3919603a8aac8b3a46e6d286",
+  "revision": "5ac27a8d9f90663d547dd56a9460479d55e4b884",
   "sources": {
     "dyndns": {
-      "count": 1894,
-      "sha256": "ae5f383e1f61d6b8ff2698318b888ae730e406ea5b3ce976b41ac862a6ce290f",
+      "count": 1893,
+      "sha256": "2c3f59c8053a6bb12430c2ad60786bce0054e46bf13fbb2fe62eccadcdd811d9",
       "source": "wildcard/dyndns-onlydomains.txt",
-      "version": "2026.1230.1519.59"
+      "version": "2026.1231.0807.49"
     },
     "hoster": {
-      "count": 1373,
-      "sha256": "84e5468ad994400877be249a40c8b7f1647cafce1796fa4e497dcca338ccdac4",
+      "count": 1374,
+      "sha256": "9f4e392776390e04a8f2d82133d14d527937c60c86d0de23956d159d76a8206c",
       "source": "wildcard/hoster-onlydomains.txt",
-      "version": "2026.1230.1859.50"
+      "version": "2026.1231.0255.49"
     },
     "ipv4": {
-      "count": 38113,
-      "sha256": "8d2f6e066677a74ee48e086c59f6ded7afc4442c535b7e16b827cda7b7ce08ca",
+      "count": 38615,
+      "sha256": "e3a9cd2aafa13a0df985e6a7fc81b9beb41fd1bf81cca04269ce7c0ace9bb908",
       "source": "ips/tif.txt"
     },
     "native.amazon": {
@@ -115,16 +115,16 @@
       "version": "2026.1228.2045.09"
     },
     "pro.mini": {
-      "count": 123252,
-      "sha256": "4183fda5877172055511dc5ae0b76a7a019de0446fb30ff1718d1b66716dc296",
+      "count": 123540,
+      "sha256": "7a88c862bd9ec87e9fe1ee75115fe666911567979c8a219db62e4aeecf096e64",
       "source": "wildcard/pro.mini-onlydomains.txt",
-      "version": "2026.1230.2303.46"
+      "version": "2026.1231.2304.29"
     },
     "tif.mini": {
-      "count": 130398,
-      "sha256": "c482c8909787ade43da9f646e6912d1e0e6fbae8cfbeb339917c0605a3ea73fb",
+      "count": 131630,
+      "sha256": "dbe3f7f34ab0aec7d27cafcf87a02139a7c23ed2702a6eb87c87365b85c003a2",
       "source": "wildcard/tif.mini-onlydomains.txt",
-      "version": "2026.1230.2254.19"
+      "version": "2026.1231.2254.41"
     }
   }
 }
