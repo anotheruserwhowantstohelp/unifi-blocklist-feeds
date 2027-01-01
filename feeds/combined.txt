@@ -1,9 +1,9 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/1c9b87e76663161b29c69cc324b105b6071ddba7
+# Source: https://github.com/hagezi/dns-blocklists/tree/57f5edb70f49746f065497b90abd49f6275350a2
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
-# Input: wildcard/dyndns-onlydomains.txt (2026.1231.0807.49)
+# Input: wildcard/dyndns-onlydomains.txt (2027.0101.1913.58)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Input: wildcard/hoster-onlydomains.txt (2027.0101.0256.27)
@@ -19,7 +19,7 @@
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
 # Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1228.2045.09)
-# Number of entries: 7110
+# Number of entries: 7079
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -1456,7 +1456,6 @@ cleansite.biz
 cleansite.info
 cleansite.us
 cli.re
-clickip.de
 clientapi-samsung.dtignite.com
 clienturl.net
 cloud-ip.biz
@@ -1814,7 +1813,6 @@ ddf.di.atlas.samsung.com
 ddl2.pl
 ddns-ip.net
 ddns-only.xyz
-ddns.cam
 ddns.com.br
 ddns.com.co
 ddns.info
@@ -1909,7 +1907,6 @@ diowebhost.com
 diskstation.eu
 diskstation.org
 ditchyourip.com
-dive2.net
 diyplans.org
 dj-rdx2-lgtvsdp-com.aws-prd.net
 dk-ad-lgsmartad-com.aws-prd.net
@@ -1925,7 +1922,6 @@ dm-ad-lgsmartad-com.aws-prd.net
 dm-info-lgsmartad-com.aws-prd.net
 dm-rdx2-lgtvsdp-com.aws-prd.net
 dmtr.ru
-dn3.co
 dnc.su
 dnet.hu
 dnkeeper.dbankcloud.com
@@ -2094,7 +2090,6 @@ dynamicdns.com.co
 dynamicdns.me.uk
 dynamicdns.org.uk
 dynamisches-dns.de
-dynamix.run
 dynathome.net
 dyndns-at-home.com
 dyndns-at-work.com
@@ -2463,8 +2458,6 @@ flex.msn.com
 flexiblegeeks.com
 flf.li
 fli.so
-flick2.me
-flick2.net
 flirten.info
 flnet.org
 float-zone.com
@@ -2500,8 +2493,6 @@ fls-na.amazon.com.mx
 flu.cc
 fluxus.org
 flyjasper.ca
-flyme2.me
-flyme2.net
 for-better.biz
 for-ladys.de
 for-more.biz
@@ -2510,6 +2501,8 @@ for-some.biz
 for-the.biz
 foreignresident.com
 forester.a2z.com
+forgot.her.name
+forgot.his.name
 formbuddy.com
 foroemprende.com
 forss.to
@@ -2715,13 +2708,11 @@ fun5.de
 fw.bz
 fwh.is
 fxltsbl.com
-fxnxs.com
 g-api-eu.ekatox.com
 g-api-in.ekatox.com
 g-api-ru.ekatox.com
 g.bing.com
 g00.msn.com
-g2url.com
 ga-ad-lgsmartad-com.aws-prd.net
 ga-info-lgsmartad-com.aws-prd.net
 gakken.shop
@@ -2778,7 +2769,6 @@ gilde.in
 gildenseite.de
 glance-analytics.trafficmanager.net
 gld.samsungosp.com
-glddns.com
 gleeze.com
 glide.page
 glitch.me
@@ -2799,7 +2789,6 @@ gm-rdx2-lgtvsdp-com.aws-prd.net
 gmz.cc
 gn-rdx2-lgtvsdp-com.aws-prd.net
 gnway.cc
-go2host.co
 godaddysites.com
 godrejeyetrace.com
 gofreeserve.com
@@ -2891,7 +2880,6 @@ guif.coloros.com
 guild-site.com
 gurcanozturk.com
 gurdit.com
-guthriecontainers.com
 gw.lt
 gw1.org
 gy-ad-lgsmartad-com.aws-prd.net
@@ -2936,7 +2924,6 @@ hbmc.net
 hd.xiaomi.com
 health-carereform.com
 healthyemployee.me
-her.name
 here-for-more.info
 herodias.net
 heroinewarrior.com
@@ -2959,7 +2946,6 @@ hilfe24h.de
 hin.tw
 hinerava.com
 hiprinter.com
-his.name
 hisearch-dra-dt-dbankcloud-com-dra.appacc-region.dbankedge.cn
 hisearch-dra-dt-dbankcloud-com-dra.appacc.dbankedge.cn
 hisearch-dra-dt-dbankcloud-com-dra.edge.dbankedge.cn
@@ -3018,9 +3004,7 @@ hopto.com
 hopto.me
 hopto.org
 hormoud.best
-host2.me
 host2go.net
-hostdns.me
 hostedforfree.com
 hostfree.pw
 hosthampster.com
@@ -3539,7 +3523,6 @@ js2.tst.applicationinsights.io
 jscatch-in-frontend.heytapmobile.com
 jscatch-sg-frontend.heytapmobile.com
 ju.mp
-jump2me.com
 jumpingcrab.com
 jundy.org
 jungleheart.com
@@ -3674,13 +3657,11 @@ lee.mx
 leechall.com
 leetleech.org
 legacywatson.trafficmanager.net
-legitdns.com
 leitud.ee
 leitungsen.de
 leivo.org
 lernt.de
 lessmiths.com
-letsgo2.me
 level3.net
 lflink.com
 lflinkup.com
@@ -4256,7 +4237,6 @@ medittech.com
 mefound.com
 mega-debrid.eu
 meibu.net
-meicosoft.com
 mein-vigor.de
 melakaboy.com
 melbrotech.co.za
@@ -4649,7 +4629,6 @@ mybluehost.me
 mybluehostin.me
 myclarevision.com
 myclickfunnels.com
-mycompany.tv
 mycpanel.rs
 mydad.info
 myddns.biz
@@ -4673,7 +4652,6 @@ myftpupload.com
 myfunnelish.com
 mygamesonline.org
 myhome-server.de
-myhouse.tv
 myip.org
 myiphost.com
 myjino.ru
@@ -4750,12 +4728,10 @@ neocities.org
 nerdcamp.net
 nerdpol.ovh
 net-freaks.com
-net2me.me
 netcabo.pt
 netcheck.pandora.xiaomi.com
 netcraze.pro
 netdorm.com
-netea.me
 netfast.org
 nethouse.ru
 netlord.de
@@ -5286,7 +5262,6 @@ pri1-id-eu.amazon-adsystem.com
 pri1-id-fe.amazon-adsystem.com
 pri1-id-us.amazon-adsystem.com
 priamaakcia.sk
-pride.moe
 primetap.com
 privacy.miui.com
 privat.lc
@@ -5321,7 +5296,6 @@ prout.be
 proxy-skadnetwork.apple.com
 proxy.sec.miui.com
 proxydns.com
-prvcy.page
 ps-ad-lgsmartad-com.aws-prd.net
 ps-eu.amazon-adsystem.com
 ps-fe.amazon-adsystem.com
@@ -5995,15 +5969,12 @@ sk-rdx2-lgtvsdp-com.aws-prd.net
 sk.tv.global.mi.com
 skc.su
 skies.tw
-skipurl.me
-skipurl.org
 skul.de
 sl-ad-lgsmartad-com.aws-prd.net
 sl-rdx2-lgtvsdp-com.aws-prd.net
 slasdot.com
 slb-apisnd-in.heytapmobile.com
 sleepless.hk
-slide2.net
 sline.net
 slwatch.co
 sly.io
@@ -6026,7 +5997,6 @@ smsu.io
 sn-ad-lgsmartad-com.aws-prd.net
 sn-info-lgsmartad-com.aws-prd.net
 sn-rdx2-lgtvsdp-com.aws-prd.net
-snap2.info
 sne.jp
 snifferip.com
 social-networking.me
@@ -6185,7 +6155,6 @@ sv.gp
 sviluppo.host
 sweb.cz
 swiftanalyticsprod.servicebus.windows.net
-swoop2.me
 swtest.ru
 sxx.in
 sy-ad-lgsmartad-com.aws-prd.net
@@ -6301,6 +6270,7 @@ tiktok-perf.mncdn.com
 tilda.ws
 time.video.ptqy.gitv.tv
 timeforchangecounselling.com
+tintira.com
 tinylink.in
 tinyrealm.com
 tinyupload.com
@@ -6761,7 +6731,6 @@ video.intl.xiaomi.com
 video.kts.g.mi.com
 video.market.xiaomi.com
 videoads.lgtvcommon.com
-vietnamddns.com
 viewdns.net
 viiic.net
 vinaddns.com

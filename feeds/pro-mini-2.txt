@@ -6,13 +6,13 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 01 Jan 2027 07:55 UTC
-# Version: 2027.0101.0755.10
+# Last modified: 01 Jan 2027 19:03 UTC
+# Version: 2027.0101.1903.47
 # Syntax: Domains (without subdomains)
 #
-# Partition 2/2 by SHA-256, sorted. HaGeZi source dated 01 Jan 2027 07:55 UTC.
+# Partition 2/2 by SHA-256, sorted. HaGeZi source dated 01 Jan 2027 19:03 UTC.
 # First partitioned 2026-12-14. GPL-3.0. See LICENSE. No warranty.
-# Number of entries: 61943
+# Number of entries: 61885
 0-02.net
 0-tox.com
 0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -57,6 +57,7 @@
 011qt7cln.com
 0123-movies.com
 0187008.com
+019386coinbase.com
 01cn.net
 01counter.com
 01free-share.com
@@ -123,7 +124,6 @@
 08f1d11fc0.com
 08jjn6gftn.data.adobedc.net
 08pkgxft0u.com
-090600.xyz
 093093.jp
 09cujmbz0y.data.adobedc.net
 0ad977e6770a54568bd385c68e1cb8065bdf72ec.com
@@ -241,10 +241,12 @@
 101pub.org
 101publicrelations.com
 102.112.2o7.net
+102.apiserv.org
 1024gongxiang.com
 1024mzs.pw
 102747event3838bilety82929.sbs
 103-parco.com
+103.chtsite.com
 1031show.net
 1043freshradio.ca.ssl.sc.omtrdc.net
 1045freshradio.ca.ssl.sc.omtrdc.net
@@ -493,7 +495,6 @@
 123p.wizardsandwhatnot.com
 123p.writingillini.com
 123p.yellowjackedup.com
-123paotui.com
 123series.us
 123sheying.com
 123watchmovies.net
@@ -830,7 +831,6 @@
 2345.com
 234doo.com
 236tw11.com
-2381280.xyz
 23dx6xe42.com
 23hssicm9.de
 23oct2023.site
@@ -1512,6 +1512,7 @@
 5df09-linear.v.fwmrm.net
 5dfiuae82.com
 5dhnv8.ru
+5e0styd60.com
 5e57z52eg13ni9rrvcoh9qj.cfd
 5e770lhs7b.com
 5e9rwtjh1s.com
@@ -1894,7 +1895,6 @@
 842359050480299.wt-eu02.net
 84302764.xyz
 845ed.v.fwmrm.net
-848trk.com
 849036415619964.wt-eu02.net
 84c20.v.fwmrm.net
 84c8cc9f-cb9pban5.cname.ebis.ne.jp
@@ -4582,7 +4582,6 @@ adrenovate.com
 adrent.net
 adrevenuerescue.com
 adrevolver.com
-adriancooks.com
 adrianlowelljohnson.com
 adrifttenderly.com
 adright.co
@@ -6046,7 +6045,6 @@ aelrjtmxchqlk.site
 aelwynvel.com
 aem-kakao-collector.onkakao.net
 aemediatraffic.com
-aemetblog.es
 aemvtngyslyzh.site
 aens.belugaboost.com
 aenwynsol.com
@@ -6351,7 +6349,6 @@ ahqcagoltfu.in
 ahranvalves.com
 ahsniper.com
 ahui123.cn
-ahvthkkjbmacr.com
 ahxldgy.com
 ahyxsscmaxmcz.site
 ahzojwemwlrow.space
@@ -10387,7 +10384,6 @@ api-sdk.datadome.co
 api-sentry.ws.126.net
 api-stg.ensonhaber.com
 api-taboola.com
-api-v4.prod.first-id.fr
 api-vn.4dvertible.com
 api-vz2-ad.skoda-auto.com
 api.76aca206c0e2134956dc03c144fe7ad2.com
@@ -10520,7 +10516,6 @@ apiproxy-logging-s3-5c4574073964ceac.elb.us-east-1.amazonaws.com
 apiproxy-logging-s3-9b3ecee3f3b65520.elb.us-east-2.amazonaws.com
 apiproxy-logging-s3-ceebd8eaebff6734.elb.eu-west-1.amazonaws.com
 apis.com.br
-apiserv.org
 apishlyglossa.cfd
 apishow.babybus.com
 apisnd.heytapmobi.com
@@ -10565,7 +10560,6 @@ apollo-us.com
 apollofind.com
 apolloint.tt.omtrdc.net
 apolloprogram.com
-apollus24.com
 apophishoggism.cfd
 apotheek-24.com
 apotheke-berlin-marzahn.de
@@ -11057,6 +11051,7 @@ ashazkawg.com
 ashermiranda.com
 ashiestoverfit.rest
 ashiraaiapp.com
+ashiraaiapp.shop
 ashkeymaties.cfd
 ashlessgruppo.cyou
 ashopay.net
@@ -11970,7 +11965,6 @@ balijalipasepugging.cyou
 balizerecipes.com
 balkgymnast.cyou
 ballaratintegratedhealth.com.au
-ballarddesighs.com
 balliumsuluan.com
 balloneyestscrubby.qpon
 ballsbanana.com
@@ -12035,7 +12029,6 @@ bankofmelbourne.com.au.ssl.sc.omtrdc.net
 bankonbet1.fr
 banksa.com.au.data.adobedc.net
 banksim-telemetry.strongbowgames.com
-banktoday.de
 bankwest.data.adobedc.net
 banmax.com
 bannacksubfeu.cyou
@@ -12512,7 +12505,6 @@ bedcordaguilt.cfd
 beddingcomfortswholesale.com
 beddingfetched.com
 bednar.biz
-bedocum.com
 bedoyocrepey.cyou
 bedraildogemartes.cfd
 bedsidemanak.cyou
@@ -12938,6 +12930,7 @@ bi.ssl.sc.omtrdc.net
 bi2vl.com
 biaofopdakxok.space
 biazfamilycom.122.2o7.net
+bibecaopupa.autos
 biberonambler.qpon
 biblemaster.com
 bicanadaequine.ca.data.adobedc.net
@@ -13026,7 +13019,6 @@ bikmovcom.122.2o7.net
 bikolyenite.com
 bikon.xyz
 bikr.co.kr.data.adobedc.net
-bikup.app
 bild.de.ssl.sc.omtrdc.net
 bilder-a.akamaihd.net
 bilder-upload.eu
@@ -13127,7 +13119,6 @@ birruspogeys.com
 birrusstunty.qpon
 birsighof.ch
 bisagrewiverns.cyou
-bisairtooneep.net
 biscuitpanics.rest
 bisefebvrz.data.adobedc.net
 bishopadhikari.com
@@ -13200,7 +13191,6 @@ bittrafficads.com
 bitumennat.com
 bitvavonew.top
 bitvisitor.com
-bitwardenmanagements.com
 bivatek.com
 bivekmpbxurgn.online
 biwfaacom.122.2o7.net
@@ -13271,7 +13261,6 @@ bkezgkhgnqcpb.online
 bkflybitzrqic.site
 bkimxsoccq.data.adobedc.net
 bkjhqkohal.com
-bkkgaming88.com
 bkkwedding.com
 bkobvbznffrqy.website
 bkpjfenmzaqjl.site
@@ -13661,7 +13650,6 @@ bonosbevvy.com
 bonsai-garden.com
 bonsaidahlia.com
 bonsaidrizzle.info
-bontent.powvideo.net
 bonus-app.net
 bonusbitcoin.co
 bonuscaf.com
@@ -13838,6 +13826,7 @@ bpcieckgpwjqp.site
 bpcn.jp
 bpj9qt97jk87c6.cyou
 bplay-argentina.com
+bpost-colis-suivi.com
 bppb.link
 bpro1.top
 bpt.webedia-group.com
@@ -13882,7 +13871,6 @@ brainybasin.com
 brairdalleger.cfd
 brakeszone.com
 brakiefissive.com
-bramoviquldrexan.org
 bramptonguardian.com.data.adobedc.net
 branch.io
 branchdsp.io
@@ -13893,6 +13881,7 @@ branderblender.com
 brandmeacademy.com
 brandmetrics.com
 brandnewtube.com
+brandonaartis.shop
 brandreachsys.com
 brandsmat.com
 brandtinoda.com
@@ -14060,7 +14049,6 @@ broflask.com
 broggleceburbetire.qpon
 broken-fun.com
 brokenbeauty.net
-broker.emqx.io
 brokersecureportal.com.data.adobedc.net
 brolink1s.site
 bromingigaton.com
@@ -14399,6 +14387,7 @@ buttons-for-website.com
 butynewoofell.com
 butyrhopers.com
 buvhlspktqqoi.online
+buwoxaurexi.autos
 buy-link.ru
 buy-magic-mushroom-kits.com
 buyaccs.com
@@ -14504,7 +14493,6 @@ byxlivaqzo.com
 byxon.com
 byyyaldwwyy.com
 byzixibyvusagi.com
-bz-af.de
 bz-berlin.de.ssl.sc.omtrdc.net
 bz-info-lgsmartad-com.aws-prd.net
 bz.cnjianzhan.net
@@ -14829,7 +14817,6 @@ candorbondimary-ai.net
 candy-spinz-casino.fr
 candyai.gg
 candybeautyproducts.com
-candypeak.de
 canekilttantrum.com
 canelasipid.com
 canellecrazy.com
@@ -15222,7 +15209,6 @@ cast.imp.joins.com
 castee.com
 casteschagoma.com
 castfilly.com
-castflowzone.com
 castoola.com
 castoola.tv
 castordevata.cyou
@@ -15370,7 +15356,6 @@ ccrtvi.com
 cctjly.com
 cctop.cl
 cctpavryrzbvb.site
-cctv66666666.com
 ccutu.com
 ccyoqysilhgyd.site
 ccyorwckak.in
@@ -15695,6 +15680,7 @@ ceravindo.pro
 cerebro.edna.yahoo.net
 cerezbox.com
 cerfina-ai.com
+cerfina.pro
 ceriphtibbit.cfd
 certainbagel.com
 certainband.com
@@ -16225,7 +16211,6 @@ ciderscautery.com
 cidvale.com.br
 ciehqtjmixqnz.site
 cieindia.com
-cielorena.net
 ciena.com.ssl.sc.omtrdc.net
 cieyyxbbhuuyn.site
 cif.su
@@ -16790,7 +16775,6 @@ clsi.actonsoftware.com
 cltmusic.com
 cltr.willhaben.at
 cltx.in
-club-5esport.com
 club-house.link
 club-sale.ru
 clubcollector.com
@@ -19957,6 +19941,7 @@ dalahasdarivng.com
 dalashasdriving.com
 dalisalda.com.ssl.sc.omtrdc.net
 dalla.eu
+dallasareynolds.shop
 dallavel.com
 dalnicka.cz
 dalpian.com
@@ -20352,7 +20337,6 @@ dbsystelentities.tt.omtrdc.net
 dbujksp6lhljo.cloudfront.net
 dbzhotfyrsqtu.online
 dbzolzzy7s.com
-dbzy.tv
 dbzy5.com
 dc-dragate-cn.heytapmobi.com
 dc-stat-in.heytapmobile.com
@@ -20484,6 +20468,7 @@ debelwastageduds.cyou
 debet88.us
 debitm.org
 debitsikatch.com
+deborahahutcherson.shop
 deboutgang.web.app
 debridetweed.cyou
 debthelppro.com
@@ -21318,7 +21303,6 @@ dkyp75kj7ldlr.cloudfront.net
 dkyteknik.com
 dkzfwhvpezgkk.space
 dl-provider.com
-dl-trm.com
 dl.downloadonly.me
 dl.episerver.net
 dl.gotosecond2.com
@@ -21461,6 +21445,7 @@ doajiltishpartner.cfd
 dob.jp
 dobbyporn.com
 dobidoist.com
+dobonyamyki.autos
 dobrolyuba.link
 dobytowsy.com
 dobzrojnergly.space
@@ -21560,6 +21545,7 @@ domusre.com
 domvikrakow.com
 domwysocki.pl
 domzpbsymwbtf.online
+donaldayoung.shop
 donaldson.com.sc.omtrdc.net
 donaldtrumpcorona.com
 donalhumpier.cfd
@@ -21698,8 +21684,6 @@ downrightfootball.com
 downybrushed.com
 dowryhandgripballot.com
 doxbin.com
-doxbin.fr
-doxbin.site
 doxbin.website
 doylymagnify.com
 dozadpl.hit.gemius.pl
@@ -21798,7 +21782,6 @@ dreameddsnames.cfd
 dreamersandbelievers.com.au
 dreamforya.com
 dreamland.be.ssl.sc.omtrdc.net
-dreamloomx.nl
 dreamsdome.com
 dreamserve.dev
 dreamteamaffiliates.com
@@ -22158,7 +22141,6 @@ dwjgopka5p.data.adobedc.net
 dwjzffrltrzxo.space
 dwkgpxohcasvp.site
 dwnlds.co
-dwphonetest.com
 dws-investments.com.102.122.2o7.net
 dwxjayoxbnyrr.cloudfront.net
 dwxlqmcwoyuub.space
@@ -22256,7 +22238,6 @@ e-movilidad.com.ssl.sc.omtrdc.net
 e-nichii.net.ssl.sc.omtrdc.net
 e-pay.club
 e-planning.net
-e-ranok.com.ua
 e-rbsi.com
 e-serviceparts.info
 e-stroymart.kz
@@ -23621,6 +23602,7 @@ eupornstar.info
 eupvygwytrdze.online
 euqoofchikhzy.space
 euqozxmnjvfdb.online
+eur-snowboots.shop
 eureenergyserrage.cyou
 eurffc-word-telemetry.officeapps.live.com
 euro-garten.com
@@ -23690,7 +23672,6 @@ evenmon-vexis.com
 event-analytics-backend.skyeng.ru
 event-analytics.mercuryo.io
 event-api.rdstation.com.br
-event-catch.com
 event-gateway.data.karrotmarket.com
 event-logger.tagboard.com
 event-portal.dailyinnovation.biz
@@ -24082,7 +24063,6 @@ exphyqtiehvre.space
 explatspurner.cyou
 exploitenterprise.com
 explorads.media
-explorerpatcher.net
 explorerpatcher.org
 expomaritt.com.ssl.sc.omtrdc.net
 exponea-api.alshaya.com
@@ -24894,8 +24874,6 @@ filterblade.org
 fim.122.2o7.net
 fimserve.com
 fimvwuzugaxq.com
-fin73-linex11.live
-fin73-linex12.live
 finalyticsdata.com
 finance-futur.com
 financecryptoworld.com
@@ -25026,6 +25004,7 @@ fitnesssponsor.com
 fitrinsysrcxe.website
 fittilyascentsnaukrar.cyou
 fitvarovanje.si
+fiuagts.online
 fivcpedanpvmr.space
 five88.biz
 five88.me
@@ -25199,7 +25178,6 @@ flowerybunch.com
 flowkbought.qpon
 flowkgurdlepenlop.cfd
 flowln.com
-flowmediaworks.com
 flowtec.com.br
 floxis.tech
 flrdra.com
@@ -25537,6 +25515,7 @@ foseccuyb4.data.adobedc.net
 fosight.com
 foskbohuqbwbe.site
 fossilsapnea.cfd
+fostchange.com
 fostercaretx.com.ssl.sc.omtrdc.net
 fotbalovyfestival.cz
 foto2bokephot.win
@@ -25737,7 +25716,6 @@ freedomadnetwork.com
 freedomcitychurch.org
 freedome-vpn.net
 freedomfordsales.ca.ssl.sc.omtrdc.net
-freedomrewardz.com
 freedownloadhq.com
 freedownloadsoft.net
 freeform.com.sc.omtrdc.net
@@ -26067,6 +26045,7 @@ futuro360.com.sc.omtrdc.net
 fuyviz.com
 fuzeon.com.sc.omtrdc.net
 fuzeon.com.ssl.sc.omtrdc.net
+fuzexuokyno.autos
 fuzljyclpqlbv.online
 fuzzypn.me
 fvaweb.it
@@ -26099,7 +26078,6 @@ fx4u.io
 fx84wjbzxy.data.adobedc.net
 fx8rurzhbf.com
 fxce.com
-fxcentrum.com
 fxclub.org
 fxdptwiqspttp.online
 fxedobhxvaiqd.site
@@ -26302,7 +26280,6 @@ gamehackingtools.com
 gamehouse.com
 gamejump.site
 gamekeyhack.com
-gamelade.vn
 gamemine.com
 gamepccrack.com
 gamepsvita.com
@@ -26699,7 +26676,6 @@ get-avast.com
 get-bryo.com
 get-derila.com
 get-express-vpn.online
-get-fuugu.com
 get-gx.net
 get-nuro.com
 get-ozoori.com
@@ -26913,7 +26889,6 @@ gigasbeparchsaucers.cfd
 gigaspinz.fr
 gigeucyldxrmp.space
 giggedanopsia.com
-gigroupholding.com
 gigsmanhowls.top
 gihernimmer.cfd
 gihmex.com
@@ -27323,7 +27298,6 @@ goldenplaycasinofr.fr
 goldenriverbend.com
 goldenstar-casino.fr
 goldenstate.com.data.adobedc.net
-goldenvegas-casino.fr
 goldenvegascasino.fr
 goldfishkapartners.com
 goldmsia.com
@@ -28113,7 +28087,6 @@ h4aovdf6hm.data.adobedc.net
 h4crrebc1mn9tlccmi96zjm.cfd
 h4g3z1-pro-mini.web.app
 h4htfgrei0.com
-h5.isnssdk.com
 h559.stamfordadvocate.com
 h567.lieksanlehti.fi
 h57vpulpu.com
@@ -28293,6 +28266,7 @@ hanseazido.com
 hanselsgipping.com
 hansvanderwerf.nl
 hanulsms.com
+hao.360.cn
 hao1680.com
 hao549.com
 haoqiebike.de
@@ -28362,6 +28336,7 @@ haschreck.com
 hasebaty.com
 hashcounts.com
 hasheryunipara.click
+hashvault.pro
 hasilgov-my.shop
 hasmob.com
 hasselscloth.cyou
@@ -28477,12 +28452,12 @@ hd-xxx.me
 hd.nvshengjie.cn
 hd.xiaomi.com
 hd2.3g.qq.com
+hdabla5g.click
 hdacode.com
 hdarea.tv
 hdbkell.com
 hdbmmpjli.com
 hdbtop.com
-hdcreditvn.com
 hdfclife.com.ssl.sc.omtrdc.net
 hdfcwqwaqmnnn.website
 hdgzmborowqng.online
@@ -28608,7 +28583,6 @@ helderdeelieraat.com
 helios.g2a.com
 heliosgesundheit.tt.omtrdc.net
 helium-mobile-prod-metrics.s3.us-west-2.amazonaws.com
-heliumcircle.com
 helix.bitformations.ca
 helixtone.fi
 hellay.net
@@ -29059,6 +29033,7 @@ hokkid5.com
 hoksomuptak.net
 hoktrips.com
 hokumboundly.com
+hokuseisha-jp.com
 holahupa.com
 holcimbe.com.data.adobedc.net
 holcimelevate.com.data.adobedc.net
@@ -29128,7 +29103,6 @@ honestlyquick.com
 honestlysweetly.com
 honestpartners.com
 honestywildlife.com
-honeybadger.io
 honeyline.co.jp
 honeyscene.com
 honeywellinternation.tt.omtrdc.net
@@ -29397,7 +29371,6 @@ html.696157.com
 html5.gamemonetize.com
 htmlhoster.com
 htmlpasta.com
-htogibvazka.in
 htpgfceptxrel.online
 htphhoyfjjupe.site
 htpm.com.cn
@@ -29700,6 +29673,7 @@ i-generation.jp
 i-i.lt
 i-mobi.pl
 i-mobile.co.jp
+i-n.sgsnssdk.com
 i-reklama.sk
 i-rent.net
 i-sg01a.ocloud.heytapmobi.com
@@ -29745,7 +29719,6 @@ i.viafoura.co
 i0gh0cpwb.com
 i0pxrscllr.data.adobedc.net
 i138.keski-hame.fi
-i16-tb.isnssdk.com
 i18nmmstat.ucweb.com
 i1zuobehgr.data.adobedc.net
 i2019.jp
@@ -29879,7 +29852,6 @@ iceportal.de.data.adobedc.net
 icepromo.info
 iceredbad.com
 icetything.cfd
-ichannel.isnssdk.com
 ichef.com.au
 ichfzso7f.com
 ichibutournee.com
@@ -30284,7 +30256,6 @@ imaginextrioja.com.ssl.sc.omtrdc.net
 imagingkneelankiness.com
 imagiraffe.shop
 imamuenaebetugif.xyz
-imansport.ir
 imaretbirses.com
 imarketservices.com
 imath.kiev.ua
@@ -30427,9 +30398,9 @@ imputerpolecat.com
 imrxppcgretqu.website
 imshiipl.cyou
 imshivoglite.qpon
-imsowiwiwiwiwi.com
 imtarts.com
 imtcnuqvkgarg.space
+imtokens.site
 imtwjwoasak.com
 imvu.com.102.122.2o7.net
 imvucredithacks.com
@@ -30733,7 +30704,6 @@ innovid.com.edgekey.net
 inoncology.com.ssl.sc.omtrdc.net
 inone517.com
 inopportuneattendants.com
-inovacegroup.com.br
 inoxiteleg.casa
 inpix-analytics.getinpix.com
 inpref.com
@@ -30743,7 +30713,6 @@ inputmapper.com
 inputspecimen.com
 inres.uspech.sk
 ins.shalltry.com
-insafbookhouse.com
 insanetrack.com
 inseamknappedretaped.cfd
 insecurealbatross.com
@@ -31203,7 +31172,6 @@ isq1tzeo0i.data.adobedc.net
 israelicoelome.com
 israelmybeloved.com
 isralink.net
-isrwwg.info
 issrapollinare.it
 isst.stofzakkie.nl
 issuersclothes.cyou
@@ -31420,6 +31388,7 @@ j6lopifgpwo3nvm.cfd
 j764.ita-savo.fi
 j76bzj49x3kiexb.cfd
 j7b5e91q85i2kw7lcpjxxeoeio756.cfd
+j7yfj0pn6.com
 j8os5nllw9.data.adobedc.net
 j927.statnews.com
 j9qz1ekpqtr9l59iq6iw6q.cfd
@@ -31469,6 +31438,7 @@ jakbar.ppg.or.id
 jakocxxpvbvsw.site
 jakou.com
 jalan.net.ssl.sc.omtrdc.net
+jalonvalorisum.pro
 jalta-jp.com
 jaluzeledeexterior.ro
 jalyjuvgyhowd.website
@@ -31573,14 +31543,11 @@ jcaholdingwemobiprodesntls.112.2o7.net
 jcb.data.adobedc.net
 jcbnozxsotycs.website
 jcbvxknlgmbrr.site
-jccgeneralcontractor.com
 jcchasezofficial.com
 jccic.jp
-jccleaningmaintenance.com
 jccogoldandsterlingsilverjewelrycastingservicesandprices.com
 jccoir.com
 jcconstructionconsulting.com
-jccounselingcenter.com
 jccppartners.com
 jcdvrri5e0.data.adobedc.net
 jcjbxydnpgqij.online
@@ -32190,6 +32157,7 @@ jurallysolums.cfd
 jurorslard.shop
 jurymanloretin.click
 jus.com.tr
+jusakaysywe.autos
 jusha.com
 just-bets.com
 justad.mobi
@@ -32744,7 +32712,6 @@ kindervertreter.de
 kindly-equivalent.com
 kindlyoutsellunderling.com
 kine.web4me.fr
-kineticharbor.com
 kinetiksoft.com
 king88.us
 kingads.digital
@@ -33229,6 +33196,7 @@ kugeshuffle.com
 kugoofrance.fr
 kuguopush.com
 kuhdi.com
+kuhusiiciba.autos
 kuichuavisibly.cfd
 kuizhai.com
 kujsc5.ru
@@ -33421,6 +33389,7 @@ labcorp.tt.omtrdc.net
 labeldom.com
 labels-analytics.tech-arms.io
 labersa.com
+labimeyleza.autos
 laboratoriocusmai.it
 laboratoriodiagnose.com
 laboratoriovision.com.br
@@ -33431,7 +33400,6 @@ labroidconfess.cyou
 labsafety.com.102.122.2o7.net
 labtechengineering.com
 laccasesenatus.com
-laceokay.com
 laceratereceiptworkman.com
 lacergrippy.click
 lacertrotter.com
@@ -33779,7 +33747,6 @@ learnblowby.com
 learnelement.ir
 learnihinder.com
 learnmore.protiviti.com
-learnn-docs.com
 learntkilning.com
 learntoopierce.com
 learnwithportals.com
@@ -34192,7 +34159,6 @@ linkscout.com
 linksource.actonsoftware.com
 linksta.cc
 linkstorms.com
-linkswaper.com
 linktrkprplr.com
 linktrust.com
 linkweb.ro
@@ -34550,6 +34516,7 @@ log-report.com
 log-report.rtcplus.com
 log-sdk.ksapisrv.com
 log-snssdk.tiktokv-us.com
+log-tb.sgsnssdk.com
 log-upload.mihoyo.com
 log-va-us-looki.capcutapi.com
 log-va.bytegsdk.com
@@ -34656,7 +34623,6 @@ log.iflytek.com
 log.igamecj.com
 log.internetat.tv
 log.ireader.com
-log.isnssdk.com
 log.iwnchbwgroup.com
 log.iypkb6.com
 log.jhgfuytrshop.com
@@ -35147,6 +35113,7 @@ lovelibra.com.au.ssl.sc.omtrdc.net
 loveling.info
 lovelycursve.com
 lovelyinduced.com
+lovelyiqar.click
 lovelypackage.com
 lovercash.com
 loverevenue.com
@@ -35701,7 +35668,6 @@ maginp.com
 magiskapp.com
 magiskmanager.com
 magiskmodule.com
-magistiq.com
 magistv.video
 magius-casino1.fr
 magius-officiel.fr
@@ -35915,6 +35881,7 @@ marascaliny.cyou
 marathondataco.com
 marblemoon.info
 marblemoon.pro
+marcavelo-jp.com
 marchesi1824.com.data.adobedc.net
 marciaarmata.com
 marcofama.it
@@ -36011,7 +35978,6 @@ martpleadescended.com
 martted.com
 martyrgotrajacharkas.cyou
 martyrspitifulnatick.qpon
-marugroup.net
 marvel.com.sc.omtrdc.net
 marvel.com.ssl.sc.omtrdc.net
 marvinbales.com
@@ -36085,7 +36051,6 @@ match2one.net
 matchbin-assets.s3.amazonaws.com
 matchcraft.com
 matchesfashion.com.ssl.sc.omtrdc.net
-matchinlovee.com
 matchjunkie.com
 matchmix.jp
 matchsinglesonly.com
@@ -39304,6 +39269,7 @@ mon-va.byteoversea.com
 mon.ad.xelements.cn
 mon.avito.ru
 mon.capcutapi.us
+mon.sgsnssdk.com
 mon.snssdk.com
 mon.tiktokv.com
 mon.tiktokv.eu.ttdns3.com
@@ -39515,6 +39481,7 @@ mp3pro.xyz
 mp4-js.pages.dev
 mp8lqgdzxb.data.adobedc.net
 mparivahan-nextgen-m.org
+mparivahan-nx1gen.org
 mpc-pilot-1-s6uit34pua-uc.a.run.app
 mpc-pilot-3-s6uit34pua-ew.a.run.app
 mpc-prod-21-1053047382554.us-central1.run.app
@@ -39565,7 +39532,6 @@ mrdmca.com
 mreg.hit.gemius.pl
 mrfmoudskehdb.online
 mrket.ubmfashion.com
-mrkmspico.com
 mrmnd.com
 mro-network.com.ssl.sc.omtrdc.net
 mrpdata.net
@@ -39971,7 +39937,6 @@ mysubscriptionstore.com.102.122.2o7.net
 mysura.it
 mysynchrony.com.data.adobedc.net
 mytemplatestorage.com
-mythex.ai
 mythings.com
 mythosupflow.com
 mythtracker.com
@@ -40788,7 +40753,6 @@ nonentignores.cfd
 nonereeling.cyou
 nonfatreused.com
 nongreysancy.click
-nonimal.com
 nonlivetalak.cyou
 nonpdrm.com
 nonprincar.casa
@@ -40804,6 +40768,7 @@ nophmhqowvyyf.online
 nora7nice.com
 norautonorautocoworkerstoolsprod.112.2o7.net
 norautoproduction.112.2o7.net
+nordaskapitalai.click
 nordea-dev.cjmadobe.com.ssl.sc.omtrdc.net
 nordea.com.data.adobedc.net
 nordea.com.ssl.sc.omtrdc.net
@@ -41023,7 +40988,6 @@ nuffnang.com
 nuffnang.com.cn
 nugg.ad
 nuhatgmuksa.in
-nuheals.com
 nui.media
 nuide.net
 nuitailoc.store
@@ -41227,7 +41191,6 @@ obepiiyefn.com
 obeus.com
 obeuzcubiyxez.space
 obiismsimaret.com
-objektdeck.de
 obkom.net.ua
 oblivioncertain.com
 oblivki.biz
@@ -41360,6 +41323,7 @@ odpfourpro.com
 odrunjcvsdcgx.space
 ods-telemetry-server.dev.oa.yo-digital.com
 odsauluxryqyw.online
+odsp.net
 odxxkeomesoiv.space
 odylismnumina.com
 odylssautfancy.cyou
@@ -41389,7 +41353,6 @@ ofeiaibnwirml.online
 ofenundholz.de
 oferta-576893902.cfd
 oferta-5849027492.icu
-oferta-6918.sbs
 oferta125.sbs
 oferta832102.shop
 oferta83921.click
@@ -41412,7 +41375,6 @@ officedepot.com.data.adobedc.net
 officedepot.tt.omtrdc.net
 officehub.nel.measure.office.net
 officeinnovations.co.za
-officence.com
 officeon.ch.ma
 officeworks.com.au.ssl.sc.omtrdc.net
 officeworks.tt.omtrdc.net
@@ -41516,7 +41478,6 @@ okjsabsmaga.de
 okkxvcuspgayc.site
 okno.ooo
 okpana.com
-okpool.top
 okr.sbdv.ru
 oktatasicentrum.uw.hu
 oktranhfyfa.com
@@ -41695,6 +41656,7 @@ online-di-analytics.arzttermin-widget.de
 online-hpsports.com
 online-liebestest.de
 online-sepetin-siparis-35.sbs
+online-sepetiniz-guvende-15.sbs
 online-sepetiniz-guvende-25.sbs
 online-sepetiniz-guvende-35.sbs
 online-sepetiniz-guvende-40.sbs
@@ -41996,6 +41958,7 @@ originmedia.tv
 orillontorero.cyou
 orion.bendingspoons.com
 orisrdymbyfso.space
+oriyamirek-jp.com
 orizon.vip
 ork8slb.adsafeprotected.com
 orlandofuntickets.com.ssl.d2.sc.omtrdc.net
@@ -42055,6 +42018,7 @@ ospreyeu.112.2o7.net
 ospreymedialp.com
 ospreyus.112.2o7.net
 oss.weread.qq.com
+osskksuxcb.com
 osteopathiehamburgterminonline.de
 ostorage-ocloud-in.allawnos.com
 ostorage-ocloud-sg.allawnos.com
@@ -42065,7 +42029,6 @@ oszkgppdzewuc.online
 ot3yic7jc7t81orj.cfd
 ota.cdn.pandora.xiaomi.com
 ota.foreign.coloros.com
-otakumediaenterprises.bond
 otakuplay.jp
 otakurabu.jp
 otalgiaqintars.com
@@ -42266,7 +42229,6 @@ owovfdbpuymfa.online
 owpey1jjvm.com
 owqdkqshefhbi.website
 owsemormyre.qpon
-owvawbor.in
 owzlodinzyjno.space
 ox.bncounter.com
 ox.ruscourt.ru
@@ -42380,6 +42342,7 @@ p6c8ggg8lu8r8o7ynijbp.cfd
 p6cjje4bpy.com
 p6p5ux6ki.com
 p7w3bmhmns.com
+p86ynzme7.com
 p9-ad-sign.byteimg.com
 p9aowwbpda.data.adobedc.net
 p9iflz1eiun115.cfd
@@ -42555,7 +42518,7 @@ pangleglobal.com
 pangolin-dsp-toutiao.com
 pangolin-sdk-toutiao1.com
 pangolin.snssdk.com
-pangolin16.isnssdk.com
+pangolin16.sgsnssdk.com
 pangsymmory.com
 panhardware.com
 paniscamaroon.cfd
@@ -42708,6 +42671,7 @@ pay.wiapy.com
 pay4results24.eu
 pay5kyp07e.data.adobedc.net
 paybackcuppy.com
+paydevlet.click
 payfasttrust.firebaseapp.com
 payment-92423.bubbleapps.io
 paymypremiums.com.sc.omtrdc.net
@@ -42720,6 +42684,7 @@ paypal.no
 paypalcz.cz
 paypalx.e-monsite.com
 paypopup.com
+paytochka24.com
 paywall.forbes.ua
 pazurkqcenffr.space
 pb.bi.gitv.tv
@@ -42807,7 +42772,6 @@ pd.sharethis.com
 pdajvhq9ib.data.adobedc.net
 pdbqrejamdktv.website
 pdeoebbbqpjdv.space
-pdf-toolz.com
 pdfxd.com
 pdgifgpbfasrb.online
 pdhczgyipnutk.website
@@ -43233,7 +43197,6 @@ pigeoon.com
 pigewang.com.cn
 pigsneyyfacks.cfd
 pigyardocrea.cyou
-pihatggmav.in
 pihiyzipfhxeh.website
 piilzpumrozlb.space
 pikeberth.com
@@ -43687,6 +43650,7 @@ pixelkatze.de
 pixelpluses.com
 pixelpop.co
 pixels-cache.icelandair.com
+pixels.ai
 pixels.experience.com
 pixels.ingbank.com.tr
 pixels.mparticle.com
@@ -44024,7 +43988,6 @@ player-telemetry.vimeo.com
 player.aniview.com
 player.spotim.market
 playershub.partners
-playflowtech.com
 playfulcabin.pro
 playfulglove.com
 playfulworld.pro
@@ -44296,7 +44259,6 @@ ponmcs.click
 pontiflex.com
 ponyo-cheriefm-fr-cddc.at-o.net
 pooinc-7dw.pages.dev
-poolfreunde.com
 poorlylift.com
 poosh.wizzo.media
 pop-store.org
@@ -44486,6 +44448,7 @@ powertunnel.org
 powksrujygbog.site
 powufhhmbkcpk.website
 powv1deo.cc
+powvideo.net
 poznaj3miasto.pl
 poznajmysie.pl
 pp-handels-gmbh.myshopify.com
@@ -44641,7 +44604,6 @@ pressize.com
 pressly.com
 pressms.ru
 prestamosseguroclick.click
-prestigue.de
 pretty-fly4.net
 prettyroad.biz
 prevebiste.casa
@@ -44791,7 +44753,6 @@ productserve.com
 productstore.clarity.dexcom.eu
 proewildfire.cn
 proext.com
-prof-vet.com
 professionaltrafficmonitor.com
 professorline.com
 proff.se.ssl.sc.omtrdc.net
@@ -44907,6 +44868,7 @@ proudflex.org
 proudlytap.com
 proudradish.com
 proueopulis-ai.com
+provenanceinvestmentsllc.digital
 provencepromotion.com
 proventpulvini.com
 provexia.com
@@ -44918,7 +44880,6 @@ provisioning.metrics.us-west-2.prd.cdo.system-monitor.com
 proxiessippleexodist.cfd
 proximic.com
 proximus.be.ssl.sc.omtrdc.net
-proxuz.com
 proxy-eu.posthog.com
 proxyclick.com
 proxyhog.com
@@ -44937,7 +44898,6 @@ prudential.com.sc.omtrdc.net
 prudsys-rde.de
 prudycrest.cfd
 pruertpexofjf.online
-prulna.com
 prw.lenovomm.com
 prx.wayfair.com
 pryerssnuffed.cyou
@@ -45035,6 +44995,7 @@ pubbug.com
 pubds.bid
 pubeasy.io
 pubfeed.linkby.com
+pubfox.funkedigital.de
 pubfuture-ssp.com
 pubgalaxy.com
 pubguru.com
@@ -45138,6 +45099,7 @@ pumaqmqix.com
 pumavobis.cyou
 pumjtpaqmxzpz.space
 pumpfun-ai.com
+pumpfun-app.pro
 pumpkin.abine.com
 punabuse.com
 punchbox.org
@@ -45684,7 +45646,6 @@ qyfhxfih0f.data.adobedc.net
 qyfkhibpaggzg.space
 qyhyypnoyzqkr.online
 qyilwubonplyd.website
-qylvexxornuzsystem.shop
 qymxuvoenjium.site
 qypaizhuo.com
 qypgnzjkoawpe.online
@@ -45831,7 +45792,6 @@ rainmaker4.production-public.tubi.io
 rainstormbloom.com
 rainviolet.com
 rainydaydogpark.com
-raisefx.com
 raivenheim.net
 rajatoto.com
 rak8s.com
@@ -45852,6 +45812,7 @@ ralphlauren.fr.ssl.sc.omtrdc.net
 ralphlauren.ie.ssl.sc.omtrdc.net
 ralphlauren.it.ssl.sc.omtrdc.net
 ralphlaurenfr.fr
+rambora.com
 rambox-analytics.web.app
 ramen.nomorenames.studio
 ramirex.ro
@@ -45882,7 +45843,6 @@ rapidbidding.com
 rapidex.co.rs
 rapidfire.cc
 rapidfoxengine.com
-rapidglow.me
 rapidhits.net
 rapidscraper.com
 rapidsend.cfd
@@ -46271,6 +46231,7 @@ reklamport.com
 reklamresimleri.yenislowradyo.com
 reklamup.com
 reknockjones.cfd
+rekyqyysyvo.autos
 rel-s.com
 rel.msn.com
 relangean.com
@@ -46282,7 +46243,6 @@ related.hu
 relateddigital.com
 relatedgrouptest.com
 relaxtionflouwerwi.shop
-relaxunwinrech.com
 relay-event.talkie-ai.com
 relay.fiverr.com
 release-me.ru
@@ -46360,7 +46320,6 @@ replikuhrenshop.de
 replotthereas.cfd
 replumewiller.cfd
 replumyapped.click
-replusstore.com
 repocket.com
 report-america2.agora.io
 report-edge.rtesvc.com
@@ -46670,7 +46629,6 @@ rightyrely.com
 rigi9bury.com
 rigidlyhefty.com
 rigorbummer.cyou
-rigoyers.net
 riguaproso.casa
 rih3i2x7rc.data.adobedc.net
 rillekizil.cfd
@@ -46861,6 +46819,7 @@ roblox.com.ss
 roblox.com.sy
 roblox.ly
 roblox.ss
+robloxy.online
 robocat-france.fr
 robotreplay.com
 robureulogia.cyou
@@ -47468,7 +47427,6 @@ ryka.com.data.adobedc.net
 rylehavenfinara-ng.net
 rylehavenfinara.org
 ryokanoutbled.com
-ryokorouter.com
 ryosrwwsczzpe.site
 rypjpineo.com
 ryrgmzvkqhgni.site
@@ -48032,7 +47990,6 @@ scplppvn1t.data.adobedc.net
 scrabemuzo.cfd
 scrapcranes.com
 scratch2cash.com
-scrcpy.net
 scrcpy.org
 screechingfurniture.com
 screechingstove.com
@@ -48290,8 +48247,6 @@ seekingdreams.com
 seeklocalcrushes.com
 seekmo.com
 seekmyshop.com
-seekurixapp.com
-seekurixtechs.com
 seemaicees.xyz
 seemerscriers.cyou
 seemzustrof.casa
@@ -49102,7 +49057,6 @@ ser-46-host.store
 ser-fox-32.site
 serdaregitim.com
 sereinechainance.space
-sereineplacange.space
 sereinevalorif.space
 serenofianceza.store
 serenomedranca.store
@@ -49510,7 +49464,6 @@ sgp-ads-realmemobile-pubgw-863378568.ap-southeast-1.elb.amazonaws.com
 sgplog.ezvizlife.com
 sgproof.com.sc.omtrdc.net
 sgscxzijngdbi.site
-sgsnssdk.com
 sgtm-apac.hubspot.com
 sgtm-milli-piyango-945430188621.europe-west1.run.app
 sgtm-nl-698411010119.europe-west4.run.app
@@ -50148,7 +50101,6 @@ shakingtacklingunpeeled.com
 shaktibharat.com
 shallonparriedgolfed.qpon
 shaloburda.link
-shalomsalaam.com
 shamipeuxppor.site
 shamsalpine.com.pk
 shamsspurns.cfd
@@ -50237,6 +50189,7 @@ shinywilds-fr.fr
 shippit-dataplane.rudderstack.com
 shipsonwheels.com
 shirtplatitude.com
+shisankeisei-jp.com
 shise.me
 shisuh.com
 shit-around.com
@@ -50313,7 +50266,6 @@ show.revico.jp
 showcrack.com
 showheroes.com
 showilyaletap.com
-showlast.me.uk
 showmelinks.com
 showmelocal.com
 showmethat.click
@@ -50324,7 +50276,6 @@ showtime.com.ssl.sc.omtrdc.net
 shpee.eco
 shpg.org
 shredlab-bike-academy-sauerland.de
-shredos.net
 shreecement.in
 shreveporttimes.com.ssl.d1.sc.omtrdc.net
 shrikesanopias.cyou
@@ -50392,6 +50343,7 @@ sift.co
 siftedcentro.com
 siftoctaveuntimed.qpon
 sighingrastus.com
+sighterthis.cfd
 sigma-agentlog-a11xxna.proxima.nie.easebar.com
 sigma-statistics-push.proxima.nie.easebar.com
 sigmanest.actonsoftware.com
@@ -50789,7 +50741,6 @@ smarthomeace.com
 smartico.ai
 smartico.one
 smartinfotech.co.in
-smartinvestvaultspro.com
 smartiwheel.com
 smartlifeguides.com
 smartmetrics.rocks
@@ -50890,6 +50841,7 @@ sniffer.oghub.io
 snifftwenty.com
 snilmbgcsukmq.online
 sniperdz.com
+snippet.omm.crownpeak.com
 snippetdata.api.swiftkey.com
 snippets-prod.oregon-b.moz.works
 snippets-stage.oregon-b.moz.works
@@ -50965,6 +50917,7 @@ soarerlintier.click
 soaringanteingvolans.cyou
 soarpower.com
 sobot.com
+sobrattyeu.bond
 sobriamedrialbor.org
 soccer-jersey-yupoo.com
 soccerinsider.net
@@ -51160,7 +51113,6 @@ sortrashion.com
 sortsorogeny.click
 sorwmmpga.com
 soshake.com
-soshutech.com
 sosilapu.org
 soslandpublishing.122.2o7.net
 sosogn-21fdd.firebaseapp.com
@@ -53209,6 +53161,7 @@ stats.rong-edge.com
 stats.rootknecht.net
 stats.rotaract.de
 stats.royalapps.com
+stats.rozku.to
 stats.ryzeo.com
 stats.sa-as.com
 stats.samsungpass.com
@@ -53751,6 +53704,7 @@ supremeindia.co.in
 suprion.ru
 suptraf.com
 surecklaw.com
+surecrestgroup.com
 surefootedpause.com
 suressedirektbank.de.data.adobedc.net
 suretcanch.casa
@@ -53788,6 +53742,8 @@ sutent.com.ssl.sc.omtrdc.net
 sutteeprattle.cyou
 sutuchillum.cyou
 suwytid.com
+suyanekori-jp.com
+suyanekori-jp.net
 suyuexs.cdn.bcebos.co
 suzannemahler.com
 suzhoubolan.com
@@ -53896,7 +53852,6 @@ syf.com.sc.omtrdc.net
 sykesscore.click
 sylnia-butik.com
 syloger.com
-sylu.net
 sylvanpestful.rest
 sylviamund.com
 sylwester-2026-89953.sbs
@@ -53919,6 +53874,7 @@ sync.first-id.fr
 sync.getpublica.com
 sync.imanego.com
 sync.mtflll-system.live
+sync.openssp.net
 sync.pmbmonetize.live
 sync.progrtb.com
 sync.quantumdex.io
@@ -54105,6 +54061,7 @@ t133.sun-sentinel.com
 t1a.jp
 t1amo.jp
 t1p-adtech.aws.route71.net
+t1qgxrijg88bhvlq67ik1kgtf.cfd
 t1tgame.com
 t1ufw6nz5f.com
 t2.hulu.com
@@ -55490,6 +55447,7 @@ timhortons.com.data.adobedc.net
 timidengland.com
 timon.zijieapi.com
 timonvalorencia.store
+timothyabutler.shop
 timum.shop
 tinaborg.com
 tindung24h.com
@@ -55690,7 +55648,6 @@ tnc0-aliec2.zijieapi.com
 tnc0-alisc1.zijieapi.com
 tnc0-normal-alisg.tiktokv.com
 tnc0-normal-useast1a.tiktokv.com
-tnc16-alisg.isnssdk.com
 tnc16-normal-us-ttp2.capcutapi.us
 tnc16-normal-useast5.tiktokv.us
 tnc16-normal-useastred.tiktokv.eu
@@ -55748,6 +55705,7 @@ tofilego.site
 tofisa.com
 tofqldmutnvdda.com
 toftmenlenaean.cyou
+tofyneazuxu.autos
 togel22.com
 togel99.com
 togelhongkongpools1.com
@@ -55792,7 +55750,6 @@ tongdun.net
 tonicgoverness.com
 tonjnhcjdovee.space
 tonsuremammies.qpon
-tontent.powvideo.net
 tonxwmkhbn.data.adobedc.net
 tonzz3.ru
 toobee.it
@@ -56976,7 +56933,6 @@ trynectar.ai
 tryonline.bid
 trysera.com
 trystpage.com
-trywellnee.com
 ts-ads.info
 ts-analysis.shoalter.com
 ts-shimada.com
@@ -57491,7 +57447,6 @@ ukrjtyqqomrof.online
 ukrnkadtkauzl.website
 uktv.co.uk.ssl.sc.omtrdc.net
 ukuleqasforsalesre.com
-ukvisaportal.com
 ukzkkfpeqhuue.site
 ul6x7kpbmz.data.adobedc.net
 ulaacsljlamnl.online
@@ -57521,7 +57476,6 @@ ultrahazardous.web.app
 ultramercial.com
 ultraomelette.com
 ultrapartners.com
-ultrasrv.de
 ultravalid.com
 uluhitailge.cfd
 ulvtbkcrmsags.space
@@ -57836,7 +57790,6 @@ unangryrouleau.com
 unative.com
 unauhottletutties.cfd
 unbeingamhar.cfd
-unbindgear.com
 unblockvid.com
 unbrick.id
 unbrownunflat.com
@@ -57865,7 +57818,6 @@ underdog.media
 underhosta.casa
 underminesprout.com
 understandingnewgraded.weebly.com
-underthebulb.co
 underwaterroyal.com
 undiscord.com
 undopedesture.rest
@@ -58560,6 +58512,7 @@ vast-errors-p2w.sitescout.com
 vast.adsafeprotected.com
 vast.adtonos.com
 vast.doubleverify.com
+vast.livesex.com
 vast.mangomediaads.com
 vastestgigi.com
 vastopatermanza.com
@@ -58909,7 +58862,6 @@ videoadserving.tv
 videoadstech.org
 videobaba.xyz
 videocast-analytics.emeritus.org
-videocdnmetrika53.com
 videocdnmetrika70.com
 videocdnmetrika72.com
 videoegg.com
@@ -59260,7 +59212,6 @@ vocaltrainer.pro
 vocento.data.adobedc.net
 voculebatel.com
 vod-tv.pl
-vod.film
 vodabur.by
 vodafone-direkt.de
 vodafone.com.102.122.2o7.net
@@ -59707,7 +59658,6 @@ watsoncab.trafficmanager.net
 waukingapiator.com
 wauqlvilrunuc.site
 wave-games.ru
-wavebrowser.co
 wavebrowser.com
 waveletiricize.cfd
 wavesend.ru
@@ -59789,10 +59739,6 @@ weanocschrik.cyou
 weaplink.com
 wearbreeze.de
 wearehearken.com
-weareknitters.com
-weareknitters.de
-weareknitters.nl
-weareknitters.se
 wearetopple.com
 wearychallengeraise.com
 weather-analytics-events.apple.com
@@ -59901,7 +59847,6 @@ webgozar.ir
 webhancer.com
 webhostingcounter.com
 webiklan.com
-webjoining.com
 webkamery-krkonose.cz
 webkatalog.li
 weblink.settrade.com
@@ -60355,7 +60300,6 @@ wingbowsteroidskirled.cfd
 wingsmob.com
 wingtalks.com
 winingnitery.qpon
-wininit.sbs
 winkdell.com
 winlinebet.com
 winnerz-enligne.fr
@@ -60551,7 +60495,6 @@ wondoads.de
 wongdoody.122.2o7.net
 wonkierboca.com
 wontealbit.casa
-wontent.powvideo.net
 wonvlbctthsve.online
 wooboo.com.cn
 woodfrost.info
@@ -60980,6 +60923,7 @@ xelquna-gld-lormeta-r8t6fc57.pages.dev
 xeluesoicpwby.online
 xelwozsjsqapz.online
 xemafimbles.click
+xemeqy7r8ikujktcx.cfd
 xen-media.com
 xenchem.com
 xenograppa.casa
@@ -61198,6 +61142,7 @@ xumctahyduixo.site
 xunyyymdfv.oss-cn-hongkong.aliyuncs.com
 xuper-tv-plus-metrics.pages.dev
 xurewbanslbqj.space
+xuxomeuhaky.autos
 xvhvm.top
 xvideoslive.com
 xviperonec.com
@@ -61682,6 +61627,7 @@ zebra.com.ssl.sc.omtrdc.net
 zebra.pushbullet.com
 zebracave.com
 zebrastorm.com
+zecojaukala.autos
 zeebestmarketing.com
 zegna.d3.sc.omtrdc.net
 zegna.tt.omtrdc.net
@@ -61744,7 +61690,6 @@ zfqmslr.com
 zfymzietyf.data.adobedc.net
 zgqqdllqu.cc
 zh-kh.com
-zh-match-wendingyule.com
 zh-one-28circle.com
 zha46hbtxx.data.adobedc.net
 zhabite.com
@@ -61836,7 +61781,7 @@ zodertracker.com
 zodiacglass.com
 zodiacshoes.com.data.adobedc.net
 zoewmp.shop
-zohoinsights.eu
+zofykueguki.autos
 zoid.in
 zombahohok.casa
 zonarivo.store
@@ -61845,9 +61790,7 @@ zondacrypto.com
 zondapatrimia.store
 zoneoccupee.com
 zonepa.com
-zontent.powvideo.net
 zontera.com
-zontime.com
 zoobee.de.ssl.sc.omtrdc.net
 zoofaster.de
 zoomanalytics.co
@@ -61910,7 +61853,6 @@ zumail.cz
 zumvu.net
 zunlen.com
 zuqesioduto.autos
-zusa-app.de
 zusellmk.click
 zuuvicdn.com
 zuverink.net
