@@ -1,29 +1,29 @@
 {
   "builder": "b8c9ed803a0c5e2f92d66b55ea5cd4ef741bc0e9b261e58b5cf92633fb5fee77",
-  "combined_count": 7079,
+  "combined_count": 7075,
   "outputs": {
-    "combined.txt": "35f6901069689ddd55c8cd598bb25be2ce59d77ef0323223b44d966874e3a410",
+    "combined.txt": "620ccba0a07f80bfbd9989d74bbba4633c4fe28cfe74d9b7b35928f261e6e45c",
     "dyndns.txt": "b8eb4a3e260ce9dbbba9babb72aa865bc036ba0a1dead8e9ce6d5b61e26bbf06",
-    "hoster.txt": "62ad7222bf5c17ab5252a282982a2418b77ecfa6c3126a96e3ad9baeac6e2417",
-    "native-amazon.txt": "0703a169b4a7a54a1ca678235c632d6e6a34a8ac6b4bed9425fe9708e82f5b8a",
-    "native-apple.txt": "cb58800d0effe78a4ac52e4cb5490441f4a6f980be0970008625a2d83d614e6a",
+    "hoster.txt": "3f3135116e75a73a97f651ae70c2d9b64c0f7ebebb13862cdb5eb22fe7752953",
+    "native-amazon.txt": "04945c17da6980564afc053a30f4bdc46cfe301845b4335935bb320f238ad54f",
+    "native-apple.txt": "ec90f910ae7bcce786552aeea79ad8e2fa201a034d3dcd07e12c2704ea9f4883",
     "native-huawei.txt": "85e9c89e072dbecfa4c737531bb9a831f4ca86a3d20f18c80e69e774b96e554b",
-    "native-lgwebos.txt": "900a2558dd5c9debb4420edcb2a3d9c317458b0bb6c8e74441f908dab3bfdc74",
+    "native-lgwebos.txt": "2e7c2eec5c80c00bd1ffb4958ed1c4514a4183a28f40fa936c68ff66502be9cb",
     "native-oppo-realme.txt": "2d72a194438c2654a3922a7a506e243d98739bf8404709c8c2205d7702f44a8c",
     "native-roku.txt": "1c649521f26dceeef16afffca78d337af1e5d10f00c1188a9c92bbf6cf9a4ce0",
-    "native-samsung.txt": "a3b377859ac4f206b36ccf7412df7a427f2782aeca57a12c6015bde6f43da734",
-    "native-tiktok-extended.txt": "b3edc9e8d2accd5a584e5102810ee2366ab6724d4365aff6884d4b4101774bd9",
-    "native-tiktok.txt": "0228c4217ebc84862f24ee60ef563734179259f4af7f4cbea803c4cd3be02d65",
+    "native-samsung.txt": "6ad90cd0d4328d4c32855686ab4d6020e0dd8372089afb154610395b3751f3ed",
+    "native-tiktok-extended.txt": "a7712a0a96b5702993f0e08c063ece2075f8720f0d8ebe749dc581ec33a63cc9",
+    "native-tiktok.txt": "4f016dab3df23c037e80dd92b75aef16d89ba10efefad406b25cbd9ea8aec9ec",
     "native-vivo.txt": "893fe760641bd3569d92f7f59524c02a860b4ad3f3e1806fd75148bfed6c9b58",
-    "native-winoffice.txt": "ee49817a572ae9d04ad764f579c300774f0cc6ef000731520edc98da18d72919",
+    "native-winoffice.txt": "b8834ecf898cc403abc366824363282780e912d8246e3fab95a966816313ac35",
     "native-xiaomi.txt": "0ae95a5b4bfb22eef19731dc871b786b38a728f38349be4777eb531335756c7a",
-    "pro-mini-1.txt": "07907fac6a67cc88db12a2837c9f9178fdfc62078f90ec55d46f57f58df26209",
-    "pro-mini-2.txt": "9e04a6589e36dc901b569945b9bb667b81fb39f5356b59e597de518e980f10f4",
-    "tif-ipv4.txt": "cc7e5cf40e436118cb5b90f98302329b88fa8ce6fc9b7a9757211ca927ac202f",
-    "tif-mini-1.txt": "38181ffdb0eca6a9bb9c2d3659cb2ac8170c2621694ed77ceb1d69791c66455d",
-    "tif-mini-2.txt": "6e24c3d6f4e1ebb873e7f5ffe587ee7bea8da03acbae78869790c6c9469a6e59"
+    "pro-mini-1.txt": "74adaf6ce38bacf98bd1ac5dce5b26134a54f91baab705695c00a27391e5e7f7",
+    "pro-mini-2.txt": "5e11c1e2d2ede6a74a175f2314a42fd229947312b2d4023f694fd6cf17d07395",
+    "tif-ipv4.txt": "9a4ea03685f1fb2a53d4d7b12b90f343cda03d5c5b36bc63e178db02000db053",
+    "tif-mini-1.txt": "f62fc0bf614ce84fcbc65a6b8ad09b2a7c64b2d9b248ae54245a8e8b99c2c6ac",
+    "tif-mini-2.txt": "a006271b39b904b6bc4773beb45585f55f3513c2df5ae073fa5031a326414577"
   },
-  "revision": "57f5edb70f49746f065497b90abd49f6275350a2",
+  "revision": "22d13df35cf650f947a26eeb7ffd62a26185a2d1",
   "sources": {
     "dyndns": {
       "count": 1862,
@@ -32,27 +32,27 @@
       "version": "2027.0101.1913.58"
     },
     "hoster": {
-      "count": 1375,
-      "sha256": "62ad7222bf5c17ab5252a282982a2418b77ecfa6c3126a96e3ad9baeac6e2417",
+      "count": 1374,
+      "sha256": "3f3135116e75a73a97f651ae70c2d9b64c0f7ebebb13862cdb5eb22fe7752953",
       "source": "wildcard/hoster-onlydomains.txt",
-      "version": "2027.0101.0256.27"
+      "version": "2027.0102.0747.14"
     },
     "ipv4": {
-      "count": 38884,
-      "sha256": "cc7e5cf40e436118cb5b90f98302329b88fa8ce6fc9b7a9757211ca927ac202f",
+      "count": 39475,
+      "sha256": "9a4ea03685f1fb2a53d4d7b12b90f343cda03d5c5b36bc63e178db02000db053",
       "source": "ips/tif.txt"
     },
     "native.amazon": {
-      "count": 374,
-      "sha256": "0703a169b4a7a54a1ca678235c632d6e6a34a8ac6b4bed9425fe9708e82f5b8a",
+      "count": 372,
+      "sha256": "04945c17da6980564afc053a30f4bdc46cfe301845b4335935bb320f238ad54f",
       "source": "wildcard/native.amazon-onlydomains.txt",
-      "version": "2026.1225.2218.47"
+      "version": "2027.0101.2216.48"
     },
     "native.apple": {
       "count": 97,
-      "sha256": "cb58800d0effe78a4ac52e4cb5490441f4a6f980be0970008625a2d83d614e6a",
+      "sha256": "ec90f910ae7bcce786552aeea79ad8e2fa201a034d3dcd07e12c2704ea9f4883",
       "source": "wildcard/native.apple-onlydomains.txt",
-      "version": "2026.1218.2217.20"
+      "version": "2027.0101.2216.37"
     },
     "native.huawei": {
       "count": 147,
@@ -62,9 +62,9 @@
     },
     "native.lgwebos": {
       "count": 463,
-      "sha256": "900a2558dd5c9debb4420edcb2a3d9c317458b0bb6c8e74441f908dab3bfdc74",
+      "sha256": "2e7c2eec5c80c00bd1ffb4958ed1c4514a4183a28f40fa936c68ff66502be9cb",
       "source": "wildcard/native.lgwebos-onlydomains.txt",
-      "version": "2026.1225.2219.38"
+      "version": "2027.0101.2217.40"
     },
     "native.oppo-realme": {
       "count": 512,
@@ -80,21 +80,21 @@
     },
     "native.samsung": {
       "count": 194,
-      "sha256": "a3b377859ac4f206b36ccf7412df7a427f2782aeca57a12c6015bde6f43da734",
+      "sha256": "6ad90cd0d4328d4c32855686ab4d6020e0dd8372089afb154610395b3751f3ed",
       "source": "wildcard/native.samsung-onlydomains.txt",
-      "version": "2026.1218.2219.17"
+      "version": "2027.0101.2218.32"
     },
     "native.tiktok": {
-      "count": 540,
-      "sha256": "0228c4217ebc84862f24ee60ef563734179259f4af7f4cbea803c4cd3be02d65",
+      "count": 539,
+      "sha256": "4f016dab3df23c037e80dd92b75aef16d89ba10efefad406b25cbd9ea8aec9ec",
       "source": "wildcard/native.tiktok-onlydomains.txt",
-      "version": "2026.1225.2219.15"
+      "version": "2027.0101.2217.16"
     },
     "native.tiktok.extended": {
-      "count": 959,
-      "sha256": "b3edc9e8d2accd5a584e5102810ee2366ab6724d4365aff6884d4b4101774bd9",
+      "count": 958,
+      "sha256": "a7712a0a96b5702993f0e08c063ece2075f8720f0d8ebe749dc581ec33a63cc9",
       "source": "wildcard/native.tiktok.extended-onlydomains.txt",
-      "version": "2026.1225.2219.27"
+      "version": "2027.0101.2217.28"
     },
     "native.vivo": {
       "count": 299,
@@ -104,9 +104,9 @@
     },
     "native.winoffice": {
       "count": 399,
-      "sha256": "ee49817a572ae9d04ad764f579c300774f0cc6ef000731520edc98da18d72919",
+      "sha256": "b8834ecf898cc403abc366824363282780e912d8246e3fab95a966816313ac35",
       "source": "wildcard/native.winoffice-onlydomains.txt",
-      "version": "2026.1225.2218.55"
+      "version": "2027.0101.2216.56"
     },
     "native.xiaomi": {
       "count": 373,
@@ -115,16 +115,16 @@
       "version": "2026.1228.2045.09"
     },
     "pro.mini": {
-      "count": 123390,
-      "sha256": "9329a86e58549044690becb884dec9ed02afd50de17af9a519b0450192e2cc54",
+      "count": 123720,
+      "sha256": "afa8387f1c57d91a6f2600b01a000480d6f8703efe65b512e4a3265563a4dce3",
       "source": "wildcard/pro.mini-onlydomains.txt",
-      "version": "2027.0101.1903.47"
+      "version": "2027.0102.0755.10"
     },
     "tif.mini": {
-      "count": 130189,
-      "sha256": "383fe834e3c206e3db8aad37eb97a2315c4a8835a51426989cb2fd11bca5281c",
+      "count": 129748,
+      "sha256": "1026e9d72c6518ebbf9f135a3f97299c9c4b9f44d21e427bf484e0b85ede3cfa",
       "source": "wildcard/tif.mini-onlydomains.txt",
-      "version": "2027.0101.1854.35"
+      "version": "2027.0102.0745.34"
     }
   }
 }

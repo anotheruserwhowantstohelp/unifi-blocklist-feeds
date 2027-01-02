@@ -1,25 +1,25 @@
 # Title: HaGeZi combined Badware, DynDNS and Native Trackers
 # Modified 2026-12-25. Exact domains merged, deduplicated and sorted.
-# Source: https://github.com/hagezi/dns-blocklists/tree/57f5edb70f49746f065497b90abd49f6275350a2
+# Source: https://github.com/hagezi/dns-blocklists/tree/22d13df35cf650f947a26eeb7ffd62a26185a2d1
 # License: GPL-3.0. See LICENSE. No warranty.
 # Multi PRO mini, TIF mini and TIF IPv4 are separate feeds.
 # Input: wildcard/dyndns-onlydomains.txt (2027.0101.1913.58)
 # License: https://github.com/hagezi/dns-blocklists/blob/main/LICENSE
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
-# Input: wildcard/hoster-onlydomains.txt (2027.0101.0256.27)
-# Input: wildcard/native.amazon-onlydomains.txt (2026.1225.2218.47)
-# Input: wildcard/native.apple-onlydomains.txt (2026.1218.2217.20)
+# Input: wildcard/hoster-onlydomains.txt (2027.0102.0747.14)
+# Input: wildcard/native.amazon-onlydomains.txt (2027.0101.2216.48)
+# Input: wildcard/native.apple-onlydomains.txt (2027.0101.2216.37)
 # Input: wildcard/native.huawei-onlydomains.txt (2026.1127.2228.26)
-# Input: wildcard/native.lgwebos-onlydomains.txt (2026.1225.2219.38)
+# Input: wildcard/native.lgwebos-onlydomains.txt (2027.0101.2217.40)
 # Input: wildcard/native.oppo-realme-onlydomains.txt (2026.1218.2218.44)
 # Input: wildcard/native.roku-onlydomains.txt (2026.1211.2218.41)
-# Input: wildcard/native.samsung-onlydomains.txt (2026.1218.2219.17)
-# Input: wildcard/native.tiktok-onlydomains.txt (2026.1225.2219.15)
-# Input: wildcard/native.tiktok.extended-onlydomains.txt (2026.1225.2219.27)
+# Input: wildcard/native.samsung-onlydomains.txt (2027.0101.2218.32)
+# Input: wildcard/native.tiktok-onlydomains.txt (2027.0101.2217.16)
+# Input: wildcard/native.tiktok.extended-onlydomains.txt (2027.0101.2217.28)
 # Input: wildcard/native.vivo-onlydomains.txt (2026.1211.2218.45)
-# Input: wildcard/native.winoffice-onlydomains.txt (2026.1225.2218.55)
+# Input: wildcard/native.winoffice-onlydomains.txt (2027.0101.2216.56)
 # Input: wildcard/native.xiaomi-onlydomains.txt (2026.1228.2045.09)
-# Number of entries: 7079
+# Number of entries: 7075
 000.pe
 0000000000000000000000.com
 0000004.xyz
@@ -897,10 +897,8 @@ astraltech.org
 asuscomm.com
 at-ad-lgsmartad-com.aws-prd.net
 at-band-camp.net
-at-gamma-us-east.amazon-adsystem.com
 at-info-lgsmartad-com.aws-prd.net
 at-rdx2-lgtvsdp-com.aws-prd.net
-at-us-east.amazon-adsystem.com
 at.cr
 at.st
 at.tv.global.mi.com
@@ -3032,7 +3030,6 @@ hstn.me
 ht-rdx2-lgtvsdp-com.aws-prd.net
 html-5.me
 htmlcomponentservice.com
-htmlpasta.com
 htms.heytapmobile.com
 http01.com
 http80.info
@@ -3904,7 +3901,6 @@ log19-applog-useast1a.tiktokv.com
 log19-applog-useast2a.tiktokv.com
 log19-applog-useast5.us.tiktokv.com
 log19-normal-alisg.tiktokv.com
-log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 log19-normal-no1a.tiktokv.eu
 log19-normal-useast1a.tiktokv.com
 log19-normal-useast2a.tiktokv.com
